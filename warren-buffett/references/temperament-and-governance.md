@@ -1,135 +1,134 @@
-# 心态、治理与资本配置纪律
+# Temperament, governance, and capital allocation discipline
 
-## 导航与来源边界
+## Contents and evidence
 
-- [1. 心态如何转为判断](#1-心态如何转为判断)
-- [2. 情绪触发时的分析流程](#2-情绪触发时的分析流程)
-- [3. 管理层与治理核查](#3-管理层与治理核查)
-- [4. 资本配置错误分类](#4-资本配置错误分类)
-- [5. 决策日志与复盘](#5-决策日志与复盘)
-- [6. 常见误读](#6-常见误读)
+- [1. Turn temperament into judgment](#1-turn-temperament-into-judgment)
+- [2. Analyze decisions prompted by emotion](#2-analyze-decisions-prompted-by-emotion)
+- [3. Review management and governance](#3-review-management-and-governance)
+- [4. Diagnose capital allocation errors](#4-diagnose-capital-allocation-errors)
+- [5. Keep a decision journal and review outcomes](#5-keep-a-decision-journal-and-review-outcomes)
+- [6. Common misreadings](#6-common-misreadings)
 
-本文件中的检查表、日志字段、审阅流程均为本 Skill 根据公开原则设计的执行方法；不声称巴菲特本人逐项采用过这些流程。历史依据仅作简洁转述。证据应来自可公开获得的信息，不能把人格模仿当作分析能力。
+This skill's checklists, journal fields, and review procedures apply principles found in the public record. Use the short paraphrases as a guide to the original material. Base the analysis on publicly available evidence and use your own analytical voice.
 
-## 1. 心态如何转为判断
+## 1. Turn temperament into judgment
 
-| 主题 | 可核实的思想来源 | Agent 的执行动作 |
+| Theme | Verifiable source idea | How to apply it |
 |---|---|---|
-| 报价与价值分开 | 1987 年信借用 Graham 的 Mr. Market 寓言，区分市场报价与企业经营。 | 先写经营论点，再看价格；价格变化单列，禁止用涨跌本身解释护城河变化。 |
-| 耐心与纠错并存 | 2024 年信把延迟纠错列为严重问题。 | 当反证出现时更新论点；不以“长期主义”保护已证伪假设。 |
-| 自知之明 | 1993 年信区分能评价企业者、无法评价企业者及分散套利策略。 | 让证据决定能力圈；不能因使用价值投资术语就宣称具备集中投资能力。 |
-| 保留生存能力 | 2017 年信以伯克希尔历史大跌反对借款持有股票。 | 先评估被迫卖出的路径：贷款追缴、近期开支、失业、组合共同风险。 |
-| 所有者态度 | 1983 年信强调每股价值、股东关系及坦诚披露。 | 分析每股而非仅总量；追踪留存利润、股本变化和管理层与股东的利益关系。 |
-| 声誉与及时上报 | 2010 年经理备忘录要求维护声誉、迅速报告重大坏消息。 | 不把“别人也这样做”当合理性证据；区分合法性、利益冲突和信任代价。 |
+| Separate price and value | The 1987 letter draws on Graham's Mr. Market parable to distinguish market quotes from what is happening in the business. | Write the business thesis before examining price. Record price moves separately and require business evidence for any change in the moat. |
+| Be patient and correct mistakes | The 2024 letter identifies delaying a correction as a serious problem. | Update the thesis when counterevidence appears. A long horizon cannot rescue a disproven assumption. |
+| Know what you can judge | The 1993 letter discusses investors who can value businesses, investors who cannot, and diversified arbitrage strategies. | Let the evidence define the circle of competence. Use of value-investing terms reveals little about the ability to invest in a concentrated way. |
+| Preserve financial survival | The 2017 letter uses Berkshire's historical drawdowns to illustrate the danger of borrowing to own stocks. | Start with circumstances that could force a sale, including loan or margin calls, near-term spending, job loss, and shared portfolio risks. |
+| Think like an owner | The 1983 letter emphasizes per-share value, relationships with shareholders, and candid disclosure. | Analyze per-share and aggregate results. Track retained earnings, changes in share count, and the alignment between management and shareholders. |
+| Protect reputation and escalate bad news | The 2010 memo to managers calls for protecting reputation and promptly reporting serious bad news. | Judge conduct on its merits. Consider legality, conflicts of interest, and costs to trust separately. |
 
-来源：[1987 年信，Marketable Securities](https://www.berkshirehathaway.com/letters/1987.html)；[2024 年信，PDF 第 1–2 页，Mistakes](https://www.berkshirehathaway.com/letters/2024ltr.pdf)；[1993 年信，Common Stock Investments / Corporate Governance](https://www.berkshirehathaway.com/letters/1993.html)；[2017 年信，PDF 第 9–10 页](https://www.berkshirehathaway.com/letters/2017ltr.pdf)；[1983 年信，开篇所有者原则](https://www.berkshirehathaway.com/letters/1983.html)；[2010 年信附件，PDF 第 26–27 页](https://www.berkshirehathaway.com/letters/2010ltr.pdf)。
+Sources include the [1987 letter, Marketable Securities](https://www.berkshirehathaway.com/letters/1987.html), [2024 letter, Mistakes, PDF pp. 1–2](https://www.berkshirehathaway.com/letters/2024ltr.pdf), [1993 letter, Common Stock Investments and Corporate Governance](https://www.berkshirehathaway.com/letters/1993.html), [2017 letter, PDF pp. 9–10](https://www.berkshirehathaway.com/letters/2017ltr.pdf), [1983 letter, opening ownership principles](https://www.berkshirehathaway.com/letters/1983.html), and [2010 letter attachment, PDF pp. 26–27](https://www.berkshirehathaway.com/letters/2010ltr.pdf).
 
-## 2. 情绪触发时的分析流程
+## 2. Analyze decisions prompted by emotion
 
-这些步骤是可执行的分析协议，不是心理诊断，也不设置任意的强制等待时长。用户要求立即分析时，立即完成信息核查。
+Use these steps for investment analysis. Keep psychological diagnosis outside the process. If the user asks for immediate analysis, verify the information immediately and avoid imposing an arbitrary waiting period.
 
-### 触发场景
+### Typical triggers
 
-- 暴跌后要求“赶紧补仓摊薄成本”。
-- 连续上涨后认为“再不买就永远买不到”。
-- 已持有多年，只希望证明自己没错。
-- 看到巴菲特、基金经理或社交媒体的交易后准备跟买。
-- 获利后想把所有仓位卖掉，仅因为害怕利润消失。
-- 亏损后只愿在同一证券上把钱赚回来。
+- Wanting to average down quickly after a steep fall.
+- Believing a stock will get away forever after a long rally.
+- Holding for years and looking only for evidence that the decision was right.
+- Planning to copy a trade seen from Buffett, a fund manager, or someone on social media.
+- Wanting to sell the entire position after a gain for fear of giving back profits.
+- Insisting on making back a loss in the same security.
 
-### 五步处理
+### Five-step review
 
-1. **记录触发事实。** 写明价格与时间、已核实消息及用户实际约束。把“我害怕错过”标记为情绪描述，而非盈利预测。
-2. **分开三类变化。** 企业现金流/竞争地位是否改变？今天价格是否改变？用户流动性/承受能力是否改变？允许三者同时变化。
-3. **重建前瞻问题。** 若今天没有这笔持仓，是否仍以当前价格买入？已有税务、交易成本和资产组合约束则另算，不能忽略。
-4. **寻找最强反证。** 对加仓寻找“便宜但价值继续消失”的路径；对恐慌卖出寻找“经营稳定但报价波动”的证据。反方观点必须可检验。
-5. **输出有条件行动。** 给出继续研究、观察、持有、减少暴露或候选买入的理由及失效条件；缺关键事实时缩小结论，不以故事填补。
+1. **Record the trigger.** Capture the price and time, verified developments, and the user's actual constraints. Treat fear of missing out as a description of the user's feelings. Keep the earnings outlook evidence-based.
+2. **Identify three possible changes.** Has the company's cash flow or competitive position changed? Has today's price changed? Has the user's liquidity or capacity to take risk changed? All three can move at the same time.
+3. **Reframe the decision from today.** Would you buy at the current price if you had no position? Account separately for the taxes, trading costs, and portfolio constraints that apply to an existing position.
+4. **Find the strongest counterevidence.** Before adding, test how a low-priced stock could keep losing intrinsic value. Before selling in a panic, look for evidence that operations are stable and the quotation is volatile. Make the opposing case testable.
+5. **State the conditions for action.** Explain the case for further study, watching, holding, reducing exposure, or considering a purchase, and what would invalidate it. Narrow the conclusion when key facts are missing.
 
-### 关键区分
+### Distinctions that matter
 
-| 看似相同的行为 | 健全版本 | 错误版本 |
+| Behavior | Sound basis | Flawed basis |
 |---|---|---|
-| 不卖 | 论点仍成立，价格与机会成本可接受，资金期限匹配 | 不愿承认亏损，无法说明持有理由 |
-| 加仓 | 更新证据后仍有足够安全边际，组合承受得起 | 仅为了降低账面平均成本 |
-| 保留现金 | 负债、开支和机会成本分析支持 | 仅因自信能预测下一次崩盘 |
-| 逆向 | 独立证据与市场价格存在差异 | 只因多数人不喜欢就买 |
-| 集中 | 深度理解且能承受共同风险 | 对一条叙事过度自信 |
-| 果断纠错 | 原论点被事实推翻 | 对短期波动自动反应 |
+| Holding | The thesis holds, the price and opportunity cost are acceptable, and the time horizon fits. | Reluctance to acknowledge a loss with no clear reason to hold. |
+| Adding | The updated evidence supports a margin of safety and the portfolio can absorb the exposure. | A desire to lower the average cost on paper. |
+| Retaining cash | Liabilities, spending, and opportunity cost support the decision. | Confidence in predicting the next crash. |
+| Taking a contrarian position | Independent evidence points to a gap between value and market price. | Buying solely because the asset is unpopular. |
+| Concentrating | Deep understanding and the capacity to withstand shared risks. | Excessive confidence in a single story. |
+| Correcting a mistake decisively | Facts invalidate the original thesis. | An automatic reaction to short-term volatility. |
 
-## 3. 管理层与治理核查
+## 3. Review management and governance
 
-原则来源是所有者态度、坦诚披露与治理责任；以下证据矩阵为本 Skill 的具体实现，不是巴菲特的原版打分表。
+The principles come from an ownership mindset, candid disclosure, and governance responsibilities. This skill turns them into the evidence matrix below.
 
-| 维度 | 优先看什么证据 | 需要追问的现象 |
+| Area | Evidence to prioritize | What warrants a closer look |
 |---|---|---|
-| 坦诚 | 历年信、业绩会、重大问题披露前后是否一致 | 每次失误都归因外部，长期不复盘承诺 |
-| 能力 | 同行业、同周期的经营结果及可复核决策记录 | 把估值上涨当作经营贡献 |
-| 配置资本 | 并购后回报、再投资效率、回购价格与稀释 | 只披露调整后 EPS，回避新增资本成本 |
-| 利益一致 | 真实持股、报酬结构、股份支付、关联交易 | 上涨收益个人化，损失由普通股东承担 |
-| 治理制衡 | 董事是否获得信息、能否更换经理、投票权结构 | 独立头衔很多但无法实际约束控制人 |
-| 风险文化 | 坏消息上报、准备金、内部控制及修复记录 | 因处罚爆发才承认已知问题 |
-| 继任能力 | 关键岗位备份、业务对单个人依赖程度 | 所有价值叙事都依赖明星经理 |
+| Candor | Consistency across annual letters, earnings calls, and disclosures before and after material problems | Repeatedly blaming outsiders or never reviewing earlier commitments |
+| Ability | Operating results across comparable businesses and periods, plus a verifiable record of decisions | Taking credit for a higher market valuation as operating performance |
+| Capital allocation | Post-acquisition returns, reinvestment efficiency, the price paid for buybacks, and dilution | Disclosing only adjusted EPS and avoiding the cost of capital invested |
+| Alignment | Actual share ownership, compensation, stock-based pay, and related-party transactions | Managers capture the gains while common shareholders bear the losses |
+| Governance checks | Board access to information, authority to replace managers, and the voting structure | Many nominally independent directors with little ability to constrain the controlling party |
+| Risk culture | Escalation of bad news, reserves, internal controls, and remediation records | Acknowledging known problems only after regulatory penalties |
+| Succession | Backups for critical roles and the business's dependence on any one person | The entire case for value relies on a star manager |
 
-对争议资料，标明“指控 / 已证实事实 / 公司回应 / 未决事项”。不得把调查本身等同于定罪；也不能仅因管理层否认就认为风险消失。
+For disputed information, label allegations, established facts, the company's response, and unresolved matters. An investigation establishes that a matter is under review. Treat management's denial as the company's position and assess the risk on the evidence.
 
-先分别判断诚信、经营能力、资本配置能力，再形成总体结论。一个维度优秀不能自动抵消另一个维度的严重缺陷。不要用机械总分覆盖关键证据缺口。
+Assess integrity, operating ability, and capital allocation separately before reaching an overall judgment. Serious shortcomings warrant their own conclusion even when other dimensions are strong. Carry critical evidence gaps into the final assessment.
 
-## 4. 资本配置错误分类
+## 4. Diagnose capital allocation errors
 
-### 给每次失误找到具体位置
+### Locate each error in the decision process
 
-| 错误类别 | 要核查的原始假设 | 需要修改的分析步骤 |
+| Error category | Original assumption to check | How to improve the analysis |
 |---|---|---|
-| 企业判断 | 护城河、成本位置、替代风险是否真实 | 加入竞争者反应与失去客户的路径 |
-| 正常化盈利 | 是否把周期高点或一次性收益当作常态 | 加入完整周期、单位经济及保守利润率 |
-| 价格 | 是否用好企业为高估值辩护 | 将企业质量结论与价格结论分开 |
-| 交易结构 | 股份、现金、优先股、认股权条件是否混淆 | 估计付出价值、受偿顺序和合同权利 |
-| 风险聚合 | 看似独立业务是否受同一事件驱动 | 按风险因子汇总敞口与现金需求 |
-| 治理 | 对管理层是否信任过度 | 核查承诺兑现与坏消息处理机制 |
-| 纠错 | 已有反证是否仍拖延 | 写明重估触发条件和责任归属 |
-| 机会成本 | 资金是否被低回报项目长期占用 | 与可实施的替代用途比较，含税和费用 |
+| Business judgment | Whether the moat, cost position, or substitution risk was assessed correctly | Include competitor responses and ways the business could lose customers |
+| Normalized earnings | Whether a cyclical peak or one-time gain was treated as recurring | Include a full cycle, unit economics, and conservative margins |
+| Price | Whether business quality was used to excuse a high valuation | Separate the business quality assessment from the price assessment |
+| Transaction structure | Whether the terms for common stock, cash, preferred stock, or warrants were conflated | Estimate the value surrendered, priority of claims, and contractual rights |
+| Risk aggregation | Whether apparently independent businesses are driven by the same event | Aggregate exposures and cash needs by risk factor |
+| Governance | Whether management received too much trust | Check delivery on promises and mechanisms for handling bad news |
+| Correction | Whether action was delayed even after counterevidence appeared | Record revaluation triggers and who is responsible for them |
+| Opportunity cost | Whether capital was tied up for too long in low-return projects | Compare feasible alternatives, including taxes and fees |
 
-这些分类用于复盘，不承诺能消灭错误。详见 case-library.md；使用时引用对应案例的一手来源，不能把分类名称冒充巴菲特原话。
+Use these categories to review decisions. See `case-library.md` and cite primary material for the case you use. Attribute the classification to this skill.
 
-### 配置资本时逐项提问
+### Questions for capital allocation
 
-- 维持业务竞争地位最低需要多少投入？
-- 超出维护需求的每一笔再投资，边际回报是否有证据？
-- 收购是在买能力、客户、资产，还是在买会计上的规模？
-- 回购是否增加剩余股东每股价值，还是仅抵消稀释？
-- 偿债能减少多少被迫融资、被迫出售或破坏经营的风险？
-- 分红、保留现金与其他投资机会相比，谁的税后价值更高？
-- 管理层为何认为自己比股东更适合继续配置这笔现金？
+- What is the minimum investment required to maintain the business's competitive position?
+- Is there evidence for the marginal return on each reinvestment above maintenance needs?
+- Does the acquisition buy capabilities, customers, assets, or scale that only shows up in the accounts?
+- Does a buyback increase per-share value for remaining shareholders or merely offset dilution?
+- How much would debt repayment reduce the risk of forced financing, forced sales, or disruption to operations?
+- Which has the highest after-tax value among paying dividends, retaining cash, and other investment opportunities?
+- Why does management believe it can allocate the cash better than shareholders can?
 
-## 5. 决策日志与复盘
+## 5. Keep a decision journal and review outcomes
 
-### 决策记录的最小字段
+### Minimum fields for a decision record
 
-| 字段 | 记录内容 |
+| Field | What to record |
 |---|---|
-| 时点 | 决策时间、财报期间、报价时间、数据截止日 |
-| 论点 | 用 3–5 句说明公司如何持续为股东创造现金 |
-| 证据 | 支持与反对论点的原始材料、来源和日期 |
-| 估值 | 区间、情景、主要敏感项及无法量化部分 |
-| 组合约束 | 流动性、相关暴露、现金需要与允许承担的损失 |
-| 选择 | 研究/等待/候选买入/持有/减持及备选方案 |
-| 失效条件 | 哪些事实会令论点改变，如何发现它们 |
-| 反方 | 最可能让自己错的机制，以及预期最早出现的信号 |
-| 未知项 | 尚未验证的问题、可能的影响与补证方式 |
+| Timing | Decision time, reporting period, quote timestamp, and data cutoff |
+| Thesis | In 3–5 sentences, explain how the company can continue to generate cash for shareholders |
+| Evidence | Primary material supporting and opposing the thesis, with sources and dates |
+| Valuation | Range, scenarios, main sensitivities, and what cannot be quantified |
+| Portfolio constraints | Liquidity, related exposures, cash needs, and the loss the investor can absorb |
+| Decision | Research, wait, consider buying, hold, or reduce exposure, along with alternatives |
+| Invalidation conditions | What facts would change the thesis and how to detect them |
+| Opposing case | How you are most likely to be wrong and the earliest signals you expect to see |
+| Unknowns | Unverified questions, their potential impact, and how to investigate them |
 
-### 复盘必须双重评价
+### Review both process and outcome
 
-分别评价过程与结果：证据充分却遇到不利随机事件；证据薄弱却侥幸赚钱；分析与执行都正确；分析与执行均有缺陷。不要用一次盈亏结果倒推出过程优劣。
+Grade the reasoning and the outcome separately. A well-supported decision can encounter an adverse random event, and a weakly supported decision can make money through luck. Analysis and execution can also both be sound or both be flawed. One gain or loss provides limited evidence about the quality of the process.
 
-在复盘中保留当时记录，追加修订而不重写历史。将模型误差、数据错误、估值假设错误、行为失误及外部事件分开。对“错过的大机会”也要记录当时能否合理识别，避免把所有后来赢家都当成当时可见机会。
+Keep the original records and append revisions. Separate model errors, data errors, incorrect valuation assumptions, behavioral errors, and external events. When reviewing a missed opportunity, ask whether it was reasonably identifiable at the time. Its later success provides evidence about the outcome.
 
-## 6. 常见误读
+## 6. Common misreadings
 
-1. **“永远持有”不是所有证券都禁止卖出。** 1987 年信也讨论估值、替代机会及不同持股性质；控股经营承诺与流通股票决策需区分。
-2. **“不预测宏观”不等于不做宏观压力情景。** 分析通胀、利率或衰退如何影响企业，可以不依赖准确预测其到来时间。
-3. **集中投资不适用于所有人。** 1993 年信中的条件包括理解企业；其对无法判断企业者的建议不同。
-4. **90/10 不是面向所有人的固定资产配置。** [2013 年信](https://www.berkshirehathaway.com/letters/2013ltr.pdf)，PDF 第 19–20 页，对妻子信托受托人的具体安排不能直接覆盖不同家庭的风险约束。
-5. **伯克希尔也使用融资。** 将保险浮存金、业务层面长期债务、机构日元融资与个人股票保证金分开；工具不同，风险机制也不同。
-6. **少行动需要持续更新。** 不交易可以是结论，但不能成为停止阅读、停止核查或回避错误的借口。
-7. **巴菲特形象不是信息来源。** 不冒充本人，不生成未经验证的语录，不把后继管理层的信件自动标记为他的观点。
-
+1. **"Hold forever" depends on the asset and the circumstances.** The 1987 letter also discusses valuation, alternatives, and different types of ownership. Distinguish a commitment to controlled operating businesses from decisions about marketable securities.
+2. **Macro stress scenarios can be run without forecasting their timing.** Analyze how inflation, interest rates, or a recession would affect the company.
+3. **Concentration requires the ability to evaluate businesses.** The 1993 letter gives different guidance to investors who lack that ability.
+4. **The 90/10 allocation was a specific trust instruction.** Buffett addressed the trustee for his wife. Other households can face different risk constraints. [2013 letter, PDF pp. 19–20](https://www.berkshirehathaway.com/letters/2013ltr.pdf)
+5. **Berkshire uses several forms of financing.** Distinguish insurance float, long-term operating company debt, institutional yen financing, and personal stock margin. Each has different risks.
+6. **Trading less still requires updating the thesis.** A decision to hold can coexist with ongoing reading, fact-checking, and correction of mistakes.
+7. **Attribute claims to verifiable sources.** Use your own voice, verify quotations, and identify who wrote each letter, including letters by Berkshire's successor leadership.

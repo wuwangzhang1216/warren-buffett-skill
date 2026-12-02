@@ -1,47 +1,47 @@
-# 证据、日期与归因规范
+# Evidence, Dates, and Attribution
 
-## 资料范围
+## Source Coverage
 
-本版本基准日为 **2026-12-01**，覆盖可由公开材料核实的巴菲特投资生涯与方法，不是全部私人交易与想法。巴菲特于该日去世的生平截止信息由伯克希尔同日公告核实；仅用于生涯范围，不用于推断价格或交易动作。[官方公告，2026-12-01，第1页](https://www.berkshirehathaway.com/news/dec0126.pdf)
+The research cutoff is **2026-12-01**. Coverage follows the public record of Buffett's investment career and methods. Berkshire announced his death on that date. Use the announcement to mark the end of the biographical record and draw any conclusions about prices or trades from separate evidence. [Berkshire's announcement, 2026-12-01, p. 1](https://www.berkshirehathaway.com/news/dec0126.pdf)
 
-资料主体是巴菲特署名的伯克希尔股东信、Owner's Manual、原始演讲和可定位的早期信件。官方网站股东信目录目前列1977–2024，书籍版本另收1965–2024；链接被索引不表示已逐段研究。[官方目录](https://www.berkshirehathaway.com/letters/letters.html)
+The main sources are Berkshire shareholder letters signed by Buffett, the Owner's Manual, original talks, and early letters with specific locators. The official online archive currently lists 1977–2024, and the collected book covers 1965–2024. An indexed link may have had only its entry checked. [Official archive](https://www.berkshirehathaway.com/letters/letters.html)
 
-2025财年股东信由Greg Abel撰写，可用于公司事实，不可冒充巴菲特亲笔观点。财年与发表年份不同。[2025财年信，开头及署名](https://www.berkshirehathaway.com/letters/2025ltr.pdf)
+Greg Abel wrote the FY2025 shareholder letter. Use it for company facts and attribute its views to Abel. Distinguish the fiscal year from the year of publication. [FY2025 letter, opening and signature](https://www.berkshirehathaway.com/letters/2025ltr.pdf)
 
-## 来源层级
+## Source Tiers
 
-| 等级 | 来源 | 用法 |
+| Tier | Source | Use |
 |---|---|---|
-| A | 巴菲特署名原文、原始视频、官方完整逐字稿 | 证明公开表述，仍需语境与日期 |
-| B | 监管文件、公司正式报告、交易公告 | 证明披露事实，不自动证明个人意图 |
-| C | 独立站点保留的原始文件扫描 | 记录作者、原日期、托管者；优先换成官方版本 |
-| D | 转述、传记、新闻、数据库、社交媒体 | 发现线索与交叉核验，关键结论回溯A/B |
+| A | Original text signed by Buffett, original video, or a complete official transcript | Establish what was said publicly. Record the context and date. |
+| B | Regulatory filings, official company reports, and transaction announcements | Support the facts disclosed. Individual intent requires its own evidence. |
+| C | Scans of original documents maintained by independent sites | Record the author, original date, and host. Prefer an official copy when available. |
+| D | Secondhand accounts, biographies, news, databases, and social media | Find leads and cross-check information. Trace material conclusions to Tier A or B. |
 
-管理层预测不是事实，官方披露仍可能有利益偏向，回顾性自述可能有事后选择。不要把来源层级当机械真伪评分。
+Treat management forecasts as projections. Consider management's incentives when reading disclosures and the possibility of selective memory in retrospectives. Evaluate reliability claim by claim.
 
-## 最小证据记录
+## Minimum Evidence Record
 
 `claim_id / claim / fact_or_inference / source_title / original_author / url / fiscal_period / published_at / accessed_at / locator / unit_currency / limitations / contradicting_evidence`
 
-区分“官方没有披露”“当前无法访问”“材料中未找到”。搜索摘要仅定位原文；访问错误不证明事实不存在。付费墙和工具故障记为访问限制。
+Distinguish “the official source did not disclose it,” “the source is currently inaccessible,” and “the material reviewed did not contain it.” Use search snippets to locate the original. Record paywalls, access errors, and tool failures as access limitations.
 
-## 日期纪律
+## Dates and Reporting Periods
 
-1. 报价需交易所、证券类别、币种、时间与时区；盘前/盘中/收盘分开。
-2. 财务数据需财年或TTM截止日；避免季度重叠，优先重述值并留痕。
-3. 持仓需报告期末、提交日、修订状态；检索日期不是仓位日期。
-4. 利率、汇率与估值日和现金流币种一致；实际/名义不可混用。
-5. 历史案例保留当时可知信息；拆股、股息、汇率、税务口径写清。
+1. For quotes, record the exchange, security class, currency, time, and time zone. Distinguish pre-market, intraday, and closing prices.
+2. For financial data, record the fiscal year or trailing 12-month end date. Avoid overlapping quarters. Prefer restated figures and record the change.
+3. For holdings, record the reporting period end, filing date, and amendment status. Keep the date of retrieval separate from the holdings date.
+4. Match interest rates and exchange rates to the valuation date and cash flow currency. Use consistent real or nominal assumptions.
+5. In historical cases, preserve the information available at the time. Explain treatment of splits, dividends, currency conversion, and taxes.
 
-## 归因与文字
+## Attribution and Quotations
 
-- 分开个人账户、Buffett Partnership、Berkshire、子公司与具体投资经理。
-- 对投资发表评论，不证明本人发起全部买卖。
-- 格雷厄姆和芒格的贡献明确署名；不吞并为单人发明。
-- 本包情景建模、风险预算、证据表、失败预演和核验门槛，是现代研究实现，不宣称巴菲特用过相同公式或表格。
-- 用原创概括与可核验链接，不复制整封信、整章书或付费逐字稿。短引用也要忠实署名定位；译文标为译述。
-- 完整性取决于关键结论有依据、反证被处理、缺口被暴露，而不是引用数或字数。
+- Distinguish Buffett's personal account, Buffett Partnership, Berkshire, Berkshire subsidiaries, and individual investment managers.
+- A public comment about an investment does not establish who initiated each trade.
+- Credit Graham and Munger for their respective contributions.
+- Attribute scenario models, risk budgets, evidence logs, premortems, and verification thresholds to this skill. They implement modern research techniques.
+- Use original summaries with verifiable links. Keep direct quotations brief and record the author and locator. Identify translations as such. Leave full letters, book chapters, and paywalled transcripts at their sources.
+- Check that the evidence supports each material conclusion, that contrary evidence is addressed, and that gaps are documented.
 
-## 更新
+## Updating Research
 
-每次更新当前财报与报价；历史方法无需全量重新下载。新资料只改变受影响的事实与假设，保留旧论点和变更原因。不把一次回答自动写成永久规则，不为旧判断删除反证。
+Refresh current filings and quotes for each research task. Reuse historical material where applicable. Update the facts and assumptions affected by new information and retain the previous thesis and reasons for the change. Keep one-off conclusions specific to their case, and preserve evidence that challenged an earlier judgment.

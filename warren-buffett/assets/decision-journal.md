@@ -1,37 +1,38 @@
-# 投资决策日志
+# Investment Decision Journal
 
-标的/日期/报价/币种：{{}}
-研究范围与资料截止：{{}}
-当时的决定与可选方案：{{}}
-资金用途、期限、组合约束：{{}}
+- **Investment, date, quoted price, and currency** — {{}}
+- **Research scope and information cutoff** — {{}}
+- **Decision and available alternatives** — {{}}
+- **Purpose of funds, time horizon, and portfolio constraints** — {{}}
 
-## 当时知道的事实
+## Facts known at the time
 
-{{来源、数据日期、已知限制；不得在复盘时改写}}
+{{Record sources, data dates, and known limitations. Preserve this entry during later reviews.}}
 
-## 关键假设与反方
+## Key assumptions and counterarguments
 
-{{经营假设、估值范围、哪些条件会使论点失效、反对意见}}
+{{Operating assumptions, valuation range, conditions that would invalidate the thesis, and objections}}
 
-## 交易冲动来自哪里
+## What is driving the urge to trade?
 
-{{事实变化、价格、从众、回本、兴奋、压力；写可观察描述}}
+{{Changes in facts, price moves, herd behavior, breaking even, excitement, or pressure. Describe observable signs.}}
 
-## 为什么此时行动或等待
+## Why act or wait now?
 
-{{价格、安全边际、流动性、机会成本、仍缺什么证据}}
+{{Price, margin of safety, liquidity, opportunity cost, and missing evidence}}
 
-## 复核触发
+## Review triggers
 
-{{财报、客户、资本投入、融资、管理、价格/价值区间变化}}
+{{Financial statements, customers, capital investment, financing, management, and changes in the price or valuation range}}
 
-## 事后追加记录
+## Follow-up entries
 
-复核日：{{}}
-新事实与来源：{{}}
-原判断哪里正确、哪里错误：{{}}
-过程质量与结果分别评价：{{}}
-运气和外部变化：{{}}
-永久损失与机会成本：{{}}
-需要修改的具体步骤：{{}}
-保留原始记录，不以后见之明覆盖旧假设。
+- **Review date** — {{}}
+- **New facts and sources** — {{}}
+- **What the original judgment got right or wrong** — {{}}
+- **Quality of the process and the outcome assessed separately** — {{}}
+- **Luck and external changes** — {{}}
+- **Permanent loss and opportunity cost** — {{}}
+- **Specific process changes** — {{}}
+
+Preserve the original decision and assumptions. Append new findings as separate entries.

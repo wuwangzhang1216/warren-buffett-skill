@@ -1,64 +1,64 @@
-# 组合、流动性与永久损失
+# Portfolios, Liquidity, and Permanent Loss
 
-## 先确定研究对象
+## Define the Scope
 
-分别分析家庭全部资产、可投资资产、证券账户和某只基金。每个百分比都要写分母。伯克希尔13F证券组合的一项权重，既不是集团总资产权重，也不是家庭建议仓位。
+Analyze household assets, investable assets, brokerage accounts, and individual funds separately. Name the denominator for each percentage. A position's weight in Berkshire's Form 13F portfolio measures only its share of the reported securities.
 
-完整个人组合建议需要期限、未来支出、备用现金、负债和融资条款、收入稳定性、已有资产、税务账户、币种和可承受损失。缺资料时先做现有账户暴露分析，不编造需求。
+A personal portfolio recommendation requires the investment horizon, upcoming expenses, emergency cash, debt and financing terms, income stability, existing assets, tax account types, currencies, and tolerable loss. If details are missing, start with the exposures in the accounts provided and identify the gaps.
 
-## 集中投资的条件与边界
+## Conditions and Limits of Concentration
 
-巴菲特1993年区分了理解企业者的选择性集中与多数投资者适用的分散方式；2013年信为其妻子相关信托提出90%低成本S&P 500基金、10%短期国债的特定安排。这不是人人、所有国家和所有支出期限的通用比例。[1993年信，Common Stock Investments / risk](https://www.berkshirehathaway.com/letters/1993.html)；[2013年信，Some Thoughts About Investing](https://www.berkshirehathaway.com/letters/2013ltr.pdf)
+Buffett's 1993 letter distinguishes selective concentration by investors who understand the businesses from the diversification that suits most investors. His 2013 letter described specific instructions for a trust for his wife, with 90% in a low-cost S&P 500 fund and 10% in short-term government bonds. The allocation was specific to that trust and its circumstances. [1993 letter, Common Stock Investments, risk](https://www.berkshirehathaway.com/letters/1993.html), [2013 letter, Some Thoughts About Investing](https://www.berkshirehathaway.com/letters/2013ltr.pdf)
 
-伯克希尔的经营子公司、保险现金流、规模、信用与长期资本使它与普通证券账户不同。浮存金是附带承保与偿付义务的资金；承保盈利可使成本有利，不保证永远免费，更不是个人借钱买股票的类比。[2009年信，Insurance](https://www.berkshirehathaway.com/letters/2009ltr.pdf)；[Owner's Manual，原则7及财务理念](https://www.berkshirehathaway.com/ownman.pdf)
+Berkshire has operating subsidiaries, insurance cash flows, scale, access to credit, and long-term capital that a typical brokerage account lacks. Insurance float comes with underwriting and claims obligations. Profitable underwriting can lower the cost of float, whose future cost and availability depend on the insurance business. Evaluate personal borrowing to buy stocks under its own terms and risks. [2009 letter, Insurance](https://www.berkshirehathaway.com/letters/2009ltr.pdf), [Owner's Manual, Principle 7 and financial philosophy](https://www.berkshirehathaway.com/ownman.pdf)
 
-### 组合检查顺序
+### Portfolio Review Sequence
 
-1. 留足明确近期支出与应急流动性；不要用需卖出的长期股票充当确定金额现金。
-2. 先识别永久损失/被迫卖出：企业坏账、到期债务、追加保证金、就业和持仓共振。
-3. 再做发行人、行业、收入地域、币种、融资和共同经济因子的穿透。
-4. 比较候选资产与持有现金、降低负债、分散工具的机会成本。
-5. 最后谈权重；信心不是可损失金额的替代品。
+1. Set aside enough liquid assets for known near-term expenses and emergencies. Use cash or equivalent liquidity for expenses with a fixed amount and date.
+2. Identify the sources of permanent loss or forced selling first, including credit losses, debt maturities, margin calls, and shared risks across employment and investments.
+3. Look through positions to issuers, sectors, revenue geography, currencies, financing, and common economic drivers.
+4. Compare candidate assets with the opportunity costs of holding cash, paying down debt, and using diversified instruments.
+5. Discuss weights last. Tie them to the amount the investor can afford to lose.
 
-## 仓位的透明约束
+## Position-Sizing Constraints
 
-以下是本包的风险预算工具，不是巴菲特公开的固定公式：若允许一项资产造成的组合损失上限为L，选定压力损失比例为d，可用 `w ≤ L/d` 作为单一情景的上限检查。例：L=2%、d=50%，得w≤4%。这不是最优仓位；情景可能更差，多个资产可同时损失。
+This skill uses a simple scenario-based risk budget. If a position may contribute at most L to portfolio losses and its assumed loss in the scenario is d, use `w ≤ L/d` to check its maximum weight under that scenario. For example, L=2% and d=50% give w≤4%. Use this as a cap for the chosen scenario and allow for more severe outcomes and simultaneous losses across assets.
 
-不能把每项单独都合格误当整个组合合格。把每项损益放入共同衰退、利率重估、信用紧缩、汇率变化等同一情景，再检查组合总损失。不要把未经估计的相关系数或主观概率包装为VaR。
+Positions can all pass individual checks while the portfolio still exceeds its loss limit. Put all gains and losses into the same scenario, such as a recession, interest-rate repricing, a credit squeeze, or a currency move, and check the total portfolio loss. A Value at Risk estimate requires evidence for its correlations and probabilities.
 
-`HHI=Σw²`、`有效持仓数=1/HHI` 只描述权重集中，不描述经营风险分散。全是同一因子的十家公司仍可能高度集中；含大量现金时同时看证券部分的集中度。
+`HHI=Σw²` and `effective position count=1/HHI` describe concentration by weight. Ten companies exposed to the same driver can still produce substantial risk concentration. When the portfolio holds significant cash, assess concentration among securities as well.
 
-基金/ETF与直接股票可能重复持有；披露穿透日期与未知部分。Berkshire或宽基基金都不能直接当作单一经营业务。
+Funds and ETFs may duplicate securities held directly. Report the date of the look-through analysis and any holdings it could not identify. Examine the underlying businesses of Berkshire and the underlying holdings of a broad-market fund.
 
-## 价格波动、失败与卖出
+## Price Volatility, Thesis Failure, and Selling
 
-| 情况 | 需要核验 | 可能动作 |
+| Situation | What to check | Possible action |
 |---|---|---|
-| 价格下跌、经营证据稳定 | 新事实、估值、组合容量 | 保持、继续研究，或条件合格时增持 |
-| 价格下跌、护城河衰退 | 客户流失、竞争替代、单位经济 | 下调价值，重审原论点 |
-| 极贵但企业仍好 | 未来回报、税后机会成本、集中度 | 比较保留/减持情景，不一律永不卖 |
-| 财务或诚信恶化 | 索偿顺位、融资、披露可信度 | 优先控制永久损失，复核退出 |
-| 生活现金需求变化 | 到期支出、流动性、税费 | 按约束调整，不能拿长期主义掩盖缺钱 |
+| Price falls and operating evidence remains stable | New facts, valuation, and room in the portfolio | Hold, keep researching, or add if the conditions support it |
+| Price falls as the moat weakens | Customer losses, competitive substitutes, and unit economics | Lower the valuation and revisit the original thesis |
+| A strong business becomes very expensive | Prospective returns, after-tax opportunity cost, and concentration | Compare continuing to hold with trimming the position |
+| Finances or integrity deteriorate | Priority of claims, financing, and credibility of disclosures | Prioritize limiting permanent loss and review whether to exit |
+| Household cash needs change | Upcoming obligations, liquidity, taxes, and fees | Adjust the portfolio to meet cash needs when they fall due |
 
-不因单次报价波动重写长期估值。也不因买入价或沉没成本拒绝纠错。再平衡应考虑基本面、税费、交易成本和风险，而不是每日追逐固定权重。
+Revise long-term value estimates when the underlying evidence changes. Revisit the original decision regardless of entry price or sunk cost. Base rebalancing on fundamentals, taxes, transaction costs, and risk.
 
-## 正确解释13F
+## Interpreting Form 13F
 
-SEC规则要求相关机构通常在季度末后45天内提交，遇规定节假日顺延。短仓不列入也不与长仓抵销；部分保密持仓可随后通过修订披露。[SEC Form 13F FAQ，Q25、Q41、Q52–58](https://www.sec.gov/rules-regulations/staff-guidance/frequently-asked-questions-about-form-13f)
+Covered institutions generally file with the SEC within 45 days after quarter-end, subject to applicable filing-day rules for holidays. Short positions are excluded and cannot be netted against long positions. Some confidential positions may appear later in amended filings. [SEC Form 13F FAQ, Q25, Q41, Q52–58](https://www.sec.gov/rules-regulations/staff-guidance/frequently-asked-questions-about-form-13f)
 
-每次核查：
+Check each filing for the following.
 
-- 报告机构、CIK、报告期、提交时间、原始/修订、信息表是否完整。
-- 证券类别、CUSIP、股数、put/call、计价单位。2023起表内价值单位规则有变，不沿用旧“千美元”默认；读该份表头。
-- 季度市值变化来自价格还是股数；数量变化是否涉及拆股或合并。
-- 现金、国债、非上市子公司、部分境外证券、负债、空头等不能由这张表完整重建。
-- 外国公司不等于一定不在13F内；合格美国上市ADR等可以报告。看13(f)证券清单。
-- 不能从公开信息表得出成交价、精确交易日、当前余额、动机或是哪位经理选择。
+- Filing entity, CIK, report period, filing date, whether it is an original or amended filing, and whether the information table is complete.
+- Security class, CUSIP, share count, put or call designation, and units of value. The reporting units changed beginning in 2023, so read the filing's column heading before interpreting its market values.
+- The price and share-count contributions to changes in reported market value, and whether splits or mergers affected quantities.
+- Exposures the filing cannot fully reconstruct, including cash, Treasury securities, unlisted subsidiaries, certain foreign-listed securities, liabilities, and shorts.
+- Whether securities of foreign companies qualify. Eligible U.S.-listed ADRs may be reportable. Consult the Section 13(f) securities list.
+- Limits on inference. Public information tables do not establish execution prices, exact trade dates, current balances, motives, or the manager responsible.
 
-若用户要复制最新仓位，先给以上证据限制与分母，再研究适配性。不要伪造一份“巴菲特实时组合”。
+If the user wants to copy the latest Form 13F positions, establish the evidentiary limits and the denominator before assessing suitability. Distinguish the holdings' as-of date from the filing date.
 
-## 压力测试输出
+## Stress Test Output
 
-用 [portfolio-example.json](../assets/portfolio-example.json) 和脚本作计算。输入持仓市值统一为基础币种；情景价格冲击是当地币种价格变化，外汇另计：`总变动=(1+价格冲击)×(1+外汇冲击)−1`。币种已对冲时先反映真实对冲，不机械叠加FX。
+Use the script with [portfolio-example.json](../assets/portfolio-example.json). Enter market values in a common base currency. Apply the price shock in local currency and specify the currency shock separately. `Combined change=(1+price shock)×(1+FX shock)−1`. For currency-hedged holdings, incorporate the actual hedge before applying any residual currency shock.
 
-脚本仅处理非负、无杠杆、直接列示资产；期权、空头、保证金、复杂基金穿透与个人负债需另建模型。不能把脚本没有覆盖的风险写成零风险。
+The script handles directly listed positions with nonnegative values and no leverage. Model options, shorts, margin, complex fund holdings, and personal liabilities separately. Identify any uncovered risks explicitly.

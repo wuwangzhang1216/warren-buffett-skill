@@ -1,180 +1,179 @@
-# 巴菲特案例库：从交易条件到可迁移判断
+# Warren Buffett Case Library
 
-## 使用方法与目录
+## How to Use This Library
 
-这里覆盖公开资料可以核实的代表案例，不能代表其一生全部决策。所有历史金额、比例和结论只对应所列年份。每个“迁移测试”都是本 Skill 的分析设计，不是巴菲特原话或保证有效的交易规则。引用页码均为链接 PDF 的物理页码，从 1 开始；HTML 用章节名定位。
+These representative cases can be checked against public records. Historical figures, percentages, and conclusions apply to the years shown. The skill's application tests are research prompts. Attribute them to the skill, and judge whether they apply to the target investment. PDF locators count physical pages starting at 1. For HTML sources, use the section names.
 
-- 能力圈与企业质量：1 GEICO、2 美国运通、3 See’s、4 可口可乐、5 Apple。
-- 资本规模与交易结构：6 BNSF、7 日本商社、8 危机时期特别融资。
-- 失败与纠错：9 纺织、10 Dexter、11 USAir、12 ConocoPhillips、13 爱尔兰银行、14 Tesco、15 PCC。
-- 尾部风险与治理：16 General Re、17 BHE、18 Salomon。
-- 早期控制与资产释放：19 Sanborn Map、20 Dempster Mill。
+- Circle of competence and business quality — 1 GEICO, 2 American Express, 3 See’s, 4 Coca-Cola, 5 Apple.
+- Scale and deal structure — 6 BNSF, 7 Japanese trading houses, 8 crisis financing.
+- Mistakes and corrections — 9 textiles, 10 Dexter, 11 USAir, 12 ConocoPhillips, 13 Irish banks, 14 Tesco, 15 PCC.
+- Tail risk and governance — 16 General Re, 17 BHE, 18 Salomon.
+- Early control investments and asset realization — 19 Sanborn Map, 20 Dempster Mill.
 
-先按待研究公司的经济问题选 1–3 个案例。说明相似之处，再指出至少一项重要差异。不要用案例类比代替当期财报、竞争证据和估值。
+Choose one to three cases based on the economics of the company under review. Explain the similarities and identify at least one material difference. Use current financial statements, competitive evidence, and valuation to test the analogy.
 
-## 1. GEICO：成本优势仍然需要承保纪律
+## 1. GEICO and the Need for Underwriting Discipline
 
-- **当时前提与机制：** 巴菲特 1951 年实地了解 GEICO；直销相对于代理渠道形成成本优势。个人早期投资、伯克希尔 1976 年危机期投资、1996 年取得全部股权是三个不同阶段。
-- **结果与限制：** 1995 年信回顾这些经历，并说明浮存金的价值取决于取得成本。低成本渠道没有自动消除错误定价或偿付能力风险。
-- **迁移测试：** 将费用率优势与赔付率分开；追踪保单续保、风险选择、准备金发展和获客成本。验证公司能否在价格不足时缩量。
-- **不能照搬：** 无法取得保险负债的普通投资者，不能把自己的融资融券等同于伯克希尔浮存金。
-- **一手依据：** [1995 年股东信](https://www.berkshirehathaway.com/letters/1995.html)，“GEICO Corporation”“Insurance Operations”；[1996 年股东信](https://www.berkshirehathaway.com/letters/1996.html)，开篇说明 1996-01-02 完成全资化。
+- **Original conditions and mechanism.** Buffett visited GEICO in 1951. Selling directly gave GEICO a cost advantage over insurers that sold through agents. Buffett's early personal stake, Berkshire's investment during the 1976 crisis, and Berkshire's acquisition of all remaining shares in 1996 were separate events.
+- **Outcome and limits.** The FY1995 letter revisits these events and explains that the value of insurance float depends on what it costs to obtain. Mispricing and solvency risk persisted even with a low-cost distribution channel.
+- **Application test.** Separate expense-ratio advantages from the loss ratio. Track renewals, risk selection, reserve development, and customer acquisition costs. Check whether the insurer can write less business when prices are inadequate.
+- **Limits to applying the case.** Investors without access to insurance liabilities should assess margin borrowing on its own terms.
+- **Primary sources.** See “GEICO Corporation” and “Insurance Operations” in the FY1995 letter. The opening of the FY1996 letter dates the acquisition of the remaining shares to 1996-01-02. [FY1995 letter](https://www.berkshirehathaway.com/letters/1995.html) · [FY1996 letter](https://www.berkshirehathaway.com/letters/1996.html)
 
-## 2. 美国运通：一次性损失与核心业务受损必须分开
+## 2. American Express and the Durability of the Core Business
 
-- **当时前提：** 1994 年信回顾，1960 年代沙拉油事件冲击股价后，Buffett Partnership 的投入约占合伙资本 40%；这不是后来伯克希尔持仓的连续同一笔交易。
-- **经济问题与结果：** 事件造成的财务损失与支付、信用服务的持续价值必须分别估计。该信同时记录了后来重新积累的持股。
-- **迁移测试：** 给事件损失、客户流失、资金来源、商户接受度分别建证据表；即使损失可封顶，也要核查信任是否不可逆破坏。
-- **不能照搬：** “丑闻后跌很多”本身不能证明可买；合伙人承担的集中度不构成普通投资者的仓位模板。
-- **一手依据：** [1994 年股东信](https://www.berkshirehathaway.com/letters/1994.html)，“Common Stock Investments”中 American Express 历史回顾。
+- **Original conditions.** The FY1994 letter recalls that the Buffett Partnership committed about 40% of its capital after the 1960s salad oil scandal hit the share price. Berkshire accumulated a separate position later.
+- **Economics and outcome.** Estimate the direct financial loss from the scandal and the lasting value of the payments and credit businesses separately. The letter also describes the later accumulation.
+- **Application test.** Build an evidence record for event losses, customer attrition, funding sources, and merchant acceptance. Even if you can cap the financial loss, check for irreversible damage to trust.
+- **Limits to applying the case.** A sharp post-scandal selloff calls for research into the actual loss and damage to the franchise. Assess concentration in light of the investor's own finances.
+- **Primary source.** See the American Express retrospective in “Common Stock Investments.” [FY1994 letter](https://www.berkshirehathaway.com/letters/1994.html)
 
-## 3. See’s：小规模企业也能输出大量可分配现金
+## 3. See’s and the Distributable Cash of a Small Business
 
-- **当时前提与机制：** Blue Chip 在 1972 年以 2,500 万美元买下 See’s。品牌、现金销售和短存货周期使业务无需随利润同步增加大量资本。
-- **结果：** 2007 年信回顾了其持续向母公司输送现金的能力；1983 年附录解释了经济商誉与账面商誉的区别。
-- **迁移测试：** 做价格、销量、毛利及维护资本开支的分解；测试涨价后客户流失，而不只看品牌知名度。
-- **不能照搬：** 高历史 ROIC 不等于高新增资本回报；缺乏可再投资空间时，应评价母公司的再配置能力。
-- **一手依据：** [2007 年股东信](https://www.berkshirehathaway.com/letters/2007ltr.pdf)，PDF 第 6 页，“Businesses – The Great, the Good and the Gruesome”；[1983 年股东信](https://www.berkshirehathaway.com/letters/1983.html)，附录“Goodwill and its Amortization: The Rules and The Realities”。
+- **Original conditions and mechanism.** Blue Chip bought See’s for $25 million in 1972. Its brand, cash sales, and short inventory cycle meant that rising earnings required relatively little additional capital.
+- **Outcome.** The FY2007 letter describes how See’s consistently supplied cash to its parent. The FY1983 appendix explains the difference between economic and accounting goodwill.
+- **Application test.** Break down price, volume, gross margin, and maintenance capex. Assess brand strength by testing what happens to customer retention after price rises.
+- **Limits to applying the case.** Estimate returns on incremental capital independently of historical ROIC. When reinvestment opportunities are limited, evaluate the parent's ability to redeploy cash.
+- **Primary sources.** See “Businesses – The Great, the Good and the Gruesome” on PDF p. 6 of the FY2007 letter and “Goodwill and its Amortization: The Rules and The Realities” in the FY1983 appendix. [FY2007 letter](https://www.berkshirehathaway.com/letters/2007ltr.pdf) · [FY1983 letter](https://www.berkshirehathaway.com/letters/1983.html)
 
-## 4. 可口可乐：复利体现为每股经济权益增长
+## 4. Coca-Cola and Compounding Per-Share Economic Value
 
-- **当时前提与回顾：** 2022 年信回顾，伯克希尔于 1994 年完成当时的长期积累，成本约 13 亿美元；收到的年度股息从 1994 年 7,500 万美元增至 2022 年 7.04 亿美元。
-- **机制与结果：** 长期持有让经营改善转为不断增加的现金分配；这是历史案例，不是对任何买入价格的认可。
-- **迁移测试：** 追踪销量、定价、品牌支出、渠道控制、当地货币收入与汇兑影响；验证未来增长是否仍支持今天的价格。
-- **不能照搬：** 以初始成本计算的股息收益率不等于今天投入资金的预期收益率；不能用历史成功替代当前估值。
-- **一手依据：** [2022 年股东信](https://www.berkshirehathaway.com/letters/2022ltr.pdf)，PDF 第 3–4 页，“The Secret Sauce”。
+- **Original conditions and retrospective.** The FY2022 letter recalls that Berkshire completed its accumulation in 1994 at a cost of about $1.3 billion. Annual dividends received grew from $75 million in 1994 to $704 million in 2022.
+- **Mechanism and outcome.** Holding through sustained operating improvements let Berkshire collect rising cash distributions. The investor's purchase price still matters.
+- **Application test.** Track volume, pricing, brand spending, control of distribution, local-currency revenue, and foreign-exchange effects. Test whether prospective growth supports today's price.
+- **Limits to applying the case.** Estimate prospective returns on capital invested at today's price. Yield on the original cost describes what happened to the historical investment.
+- **Primary source.** See “The Secret Sauce,” PDF pp. 3–4. [FY2022 letter](https://www.berkshirehathaway.com/letters/2022ltr.pdf)
 
-## 5. Apple：看透持股比例、留存收益与回购
+## 5. Apple and the Economics of Retained Earnings and Buybacks
 
-- **可验证的回顾：** 2021 年信说明 Apple 回购令伯克希尔持股比例增加，并区分收到的股息与所对应的企业盈利。
-- **机制与结果：** 股数不变也可能获得更大经济权益；只看现金股息会遗漏未分配盈利的用途。
-- **迁移测试：** 将真实经营增长、股数减少和估值变化分拆；检查回购价格、股权薪酬稀释、产品替代及生态依赖。
-- **不能照搬：** 回购不是在任意价格都增值；该信并不完整记录最初选股分工，不得把伯克希尔每一笔买卖自动归为巴菲特本人决定。
-- **一手依据：** [2021 年股东信](https://www.berkshirehathaway.com/letters/2021ltr.pdf)，PDF 第 5 页，“Our Four Giants”中 Apple。
+- **Documented retrospective.** The FY2021 letter explains how Apple's buybacks increased Berkshire's percentage ownership. It distinguishes the dividends Berkshire received from its share of Apple's earnings.
+- **Mechanism and outcome.** An unchanged share count can represent a larger economic stake. Track how the business uses retained earnings as well as the dividends it pays.
+- **Application test.** Separate operating growth, the change in shares outstanding, and the change in valuation. Examine buyback prices, dilution from equity compensation, competing products, and reliance on the ecosystem.
+- **Limits to applying the case.** Whether buybacks add value depends on the price. The letter offers a partial record of who selected the stock, so verify who made each trade before attributing it to Buffett.
+- **Primary source.** See the Apple discussion in “Our Four Giants,” PDF p. 5. [FY2021 letter](https://www.berkshirehathaway.com/letters/2021ltr.pdf)
 
-## 6. BNSF：重资本业务也可能有合理投资价值
+## 6. BNSF and the Value of Capital-Intensive Businesses
 
-- **前提与机制：** 2010 年信将 BNSF 与 MidAmerican 单列为受监管、资本密集业务：资产寿命长，持续投资必要，融资结构与经营现金流必须相称。
-- **结果与限制：** 这类业务与 See’s 的资金效率不同，不能因为资本开支大就一概排除，也不能忽略维护投入。
-- **迁移测试：** 用穿越周期的运量、定价、运营效率、维护资本开支及压力利息保障倍数检验价值。
-- **不能照搬：** 不能把折旧全部加回就称作自由现金流；基础设施重要性也不保证股东回报。
-- **一手依据：** [2010 年股东信](https://www.berkshirehathaway.com/letters/2010ltr.pdf)，PDF 第 13–14 页，“Regulated, Capital-Intensive Businesses”。
+- **Original conditions and mechanism.** The FY2010 letter groups BNSF and MidAmerican as regulated, capital-intensive businesses. Their assets are long-lived, continued investment is necessary, and financing must fit operating cash flows.
+- **Outcome and limits.** The capital economics differ from those at See’s. Evaluate the return available after maintenance spending before deciding whether high capital requirements make the investment unattractive.
+- **Application test.** Test value using through-cycle freight volumes, pricing, operating efficiency, maintenance capex, and interest coverage under stress.
+- **Limits to applying the case.** Deduct the required capital spending when estimating free cash flow. Even essential infrastructure can produce inadequate returns for shareholders.
+- **Primary source.** See “Regulated, Capital-Intensive Businesses,” PDF pp. 13–14. [FY2010 letter](https://www.berkshirehathaway.com/letters/2010ltr.pdf)
 
-## 7. 日本五大商社：价值判断与币种融资分开
+## 7. Japan's Five Trading Houses and the Currency of Financing
 
-- **前提与机制：** 2024 年信记载，2019 年开始购入五家商社；关注价格、资本配置及股东待遇，并以固定利率日元借款寻求大致币种中性。
-- **结果与限制：** 信中将其定位为长期持有，但这不是对未来汇率作方向预测，也不是无风险套利。
-- **迁移测试：** 分别压力测试商品周期、子公司资产质量、资本分配、融资到期和本币股息覆盖利息。
-- **不能照搬：** 个人融资成本、抵押品规则和税负可能完全不同；不能机械复制杠杆或持仓比例。
-- **一手依据：** [2024 年股东信](https://www.berkshirehathaway.com/letters/2024ltr.pdf)，PDF 第 10–11 页，“Berkshire Increases its Japanese Investments”。
+- **Original conditions and mechanism.** The FY2024 letter dates the first purchases of the five trading houses to 2019. Berkshire focused on price, capital allocation, and treatment of shareholders. It borrowed in yen at fixed rates to seek roughly currency-neutral exposure.
+- **Outcome and limits.** The letter frames these as long-term holdings. The financing addresses currency exposure, and the investments still carry risk.
+- **Application test.** Stress-test commodity cycles, subsidiary asset quality, capital allocation, financing maturities, and whether local-currency dividends cover interest.
+- **Limits to applying the case.** An individual investor's borrowing costs, collateral rules, and taxes may differ substantially. Size leverage and positions to those circumstances.
+- **Primary source.** See “Berkshire Increases its Japanese Investments,” PDF pp. 10–11. [FY2024 letter](https://www.berkshirehathaway.com/letters/2024ltr.pdf)
 
-## 8. 2008 年特别融资：证券条款比公司名称更重要
+## 8. The Terms of Berkshire's 2008 Crisis Financing
 
-- **前提与机制：** 2008 年信说明对 Wrigley、Goldman Sachs、GE 的固定收益投资附有股权参与，且伯克希尔仍坚持充足现金。
-- **结果与限制：** 这些投资的收益结构不能用同一发行人的普通股代替；普通投资者未必取得相同条款。
-- **迁移测试：** 逐条列出受偿顺序、票息、赎回权、期限、认股权、摊薄、违约情景和实际可交易价格。
-- **不能照搬：** “巴菲特救助某公司”不意味着所有资本结构层级都便宜，也不意味偿付风险消失。
-- **一手依据：** [2008 年股东信](https://www.berkshirehathaway.com/letters/2008ltr.pdf)，PDF 第 15 页，“Investments”。
+- **Original conditions and mechanism.** The FY2008 letter describes fixed-income investments in Wrigley, Goldman Sachs, and GE that came with equity participation. Berkshire kept ample cash.
+- **Outcome and limits.** These instruments had different payoffs from the issuers' common shares, and other investors may have lacked access to the same terms.
+- **Application test.** Record priority, coupon, redemption rights, maturity, warrants, dilution, default scenarios, and the actual price available for the instrument.
+- **Limits to applying the case.** When Berkshire provides rescue financing, evaluate each layer of the capital structure at its own price and assess the issuer's ability to pay.
+- **Primary source.** See “Investments,” PDF p. 15. [FY2008 letter](https://www.berkshirehathaway.com/letters/2008ltr.pdf)
 
-## 9. 伯克希尔纺织：便宜资产可能不断消耗现金
+## 9. Berkshire Textiles and the Cash Demands of Cheap Assets
 
-- **前提与机制：** 1985 年信回顾纺织业务：设备投入能够局部降本，但竞争者跟进后，收益被行业降价吞噬；优秀经理无法改变整体经济性。
-- **结果：** 1985 年关闭业务。巴菲特承认对持续经营前景判断错误、退出过慢。
-- **迁移测试：** 分开检查资产账面价值、清算可收回金额、维持竞争所需投资与真实定价权；重做竞争者共同扩产情景。
-- **不能照搬：** 股票跌破净资产并不自动形成安全边际；过去投入和员工情感也不能证明新增资本可回收。
-- **一手依据：** [1985 年股东信](https://www.berkshirehathaway.com/letters/1985.html)，“Shutdown of Textile Business”。
+- **Original conditions and mechanism.** The FY1985 letter explains that spending on equipment could reduce costs at an individual mill, but industrywide adoption passed the savings on as lower prices. Capable managers could do little to change those economics.
+- **Outcome.** Berkshire closed the business in 1985. Buffett acknowledged misjudging the prospects for continued operation and waiting too long to exit.
+- **Application test.** Evaluate book value, recoverable liquidation value, investment needed to stay competitive, and actual pricing power separately. Recalculate the outcome if competitors all add capacity.
+- **Limits to applying the case.** A price below book value needs a recovery analysis. Judge new spending on the cash it can generate, even when past investment and obligations to employees weigh on the decision.
+- **Primary source.** See “Shutdown of Textile Business.” [FY1985 letter](https://www.berkshirehathaway.com/letters/1985.html)
 
-## 10. Dexter：错误并购加上错误支付方式
+## 10. Dexter and the Cost of Paying in Shares
 
-- **前提与机制：** 巴菲特误判 Dexter 能抵御低成本进口竞争，又用伯克希尔股票支付。2001 年信还承认必要的经营调整被拖延。
-- **结果：** 2007 年回顾指出，被放弃的伯克希尔股权使真实机会成本远超最初交易金额。
-- **迁移测试：** 同时估计买入资产价值与付出股权价值；比较进口替代速度、成本差距和管理层纠错记录。
-- **不能照搬：** 股份支付不是“免费”，交易 EPS 增厚也不是每股内在价值增加的证明。
-- **一手依据：** [2001 年股东信](https://www.berkshirehathaway.com/letters/2001pdf.pdf)，PDF 第 12 页，鞋业段落；[2007 年股东信](https://www.berkshirehathaway.com/letters/2007ltr.pdf)，PDF 第 8 页，Dexter 回顾。
+- **Original conditions and mechanism.** Buffett overestimated Dexter's ability to withstand low-cost import competition and paid in Berkshire shares. In the FY2001 letter, he also acknowledged delays in making necessary operating changes.
+- **Outcome.** The FY2007 retrospective explained how the value of the Berkshire shares surrendered made the opportunity cost far greater than the opening deal value.
+- **Application test.** Value both the acquired assets and the shares surrendered. Examine how quickly imports can replace domestic products, the cost gap, and management's record of correcting errors.
+- **Limits to applying the case.** Treat issued shares as consideration with an opportunity cost. Recalculate intrinsic value per share even when the transaction increases EPS.
+- **Primary sources.** See the shoe business discussion on PDF p. 12 in the FY2001 letter and the Dexter retrospective on PDF p. 8 in the FY2007 letter. [FY2001 letter](https://www.berkshirehathaway.com/letters/2001pdf.pdf) · [FY2007 letter](https://www.berkshirehathaway.com/letters/2007ltr.pdf)
 
-## 11. USAir 优先股：最终赚钱不证明决策正确
+## 11. USAir Preferred Stock and the Quality of the Original Decision
 
-- **前提与机制：** 1996 年信承认，1989 年买入时过度依赖过去盈利及优先证券的表面保护，低估了竞争性票价与旧成本结构的冲突。
-- **结果：** 曾停付股息、减值；2007 年信回顾其 1998 年退出实际上获利。不得将此案例写成确定的最终亏损。
-- **迁移测试：** 优先级、违约保护、现金来源分别评估；分别评分“事前分析质量”和“事后赚钱结果”。
-- **不能照搬：** 行业反弹或合同罚息救回一笔投资，不足以验证原商业判断。
-- **一手依据：** [1996 年股东信](https://www.berkshirehathaway.com/letters/1996.html)，“USAir”；[2007 年股东信](https://www.berkshirehathaway.com/letters/2007ltr.pdf)，PDF 第 7 页。
+- **Original conditions and mechanism.** In the FY1996 letter, Buffett acknowledged that the 1989 purchase relied too heavily on past earnings and the apparent protection of preferred stock. He underestimated the strain of competitive fares on the airline's legacy cost structure.
+- **Outcome.** USAir suspended dividends, and Berkshire wrote down the investment. The FY2007 letter records that Berkshire ultimately made a profit when it exited in 1998.
+- **Application test.** Evaluate seniority, default protection, and the sources of cash separately. Score the original analysis using information available at the time, then record the eventual profit separately.
+- **Limits to applying the case.** When an industry recovery or contractual penalty interest rescues an investment, reassess the original business judgment independently of the payoff.
+- **Primary sources.** See “USAir” in the FY1996 letter and PDF p. 7 of the FY2007 letter. [FY1996 letter](https://www.berkshirehathaway.com/letters/1996.html) · [FY2007 letter](https://www.berkshirehathaway.com/letters/2007ltr.pdf)
 
-## 12. ConocoPhillips：周期高点利润不是正常利润
+## 12. ConocoPhillips and Normalizing Cyclical Earnings
 
-- **前提与机制：** 2008 年信中，巴菲特承认在油气价格接近高位时大量买入，随后能源价格下降造成重大损失。
-- **结果与限制：** 长期能源需求判断不能弥补不合理的买入价格。
-- **迁移测试：** 同时计算低、中、高商品价格下的成本曲线、维持资本支出和股权价值；检查“低 PE”是否只是利润处在周期峰值。
-- **不能照搬：** 商品长期看涨观点不能直接转化为生产商的无条件买入结论。
-- **一手依据：** [2008 年股东信](https://www.berkshirehathaway.com/letters/2008ltr.pdf)，PDF 第 15 页，“Investments”。
+- **Original conditions and mechanism.** In the FY2008 letter, Buffett acknowledged buying heavily when oil and gas prices were near their highs. The subsequent decline in energy prices produced a major loss.
+- **Outcome and limits.** A sound long-run view of energy demand can coexist with a purchase price that leaves too little room for error.
+- **Application test.** Model the cost curve, sustaining capex, and equity value under low, midrange, and high commodity prices. Check whether a low P/E reflects earnings near the top of the cycle.
+- **Limits to applying the case.** A bullish long-run commodity outlook still requires a producer-specific valuation and investment conditions.
+- **Primary source.** See “Investments,” PDF p. 15. [FY2008 letter](https://www.berkshirehathaway.com/letters/2008ltr.pdf)
 
-## 13. 爱尔兰银行：表面便宜可能掩盖资本损耗
+## 13. Irish Banks and the Cost of Capital Erosion
 
-- **可核实事实：** 2008 年信记录，两家爱尔兰银行股票投入 2.44 亿美元，年末减记至 2,700 万美元。信中未列出本案例足以重建全部原始信贷判断的材料。
-- **机制推断：** 对银行，便宜估值必须结合资产质量、损失吸收能力与融资结构；这是本 Skill 的分析推论，非信中完整归因。
-- **迁移测试：** 压力测试坏账、抵押品折价、资本增发及存款流失后每股价值，先重算资本再谈 PB。
-- **不能照搬：** 不得凭这段回顾猜测未披露银行名称、买入日期、全部退出现金或完整 IRR。
-- **一手依据：** [2008 年股东信](https://www.berkshirehathaway.com/letters/2008ltr.pdf)，PDF 第 15 页，“Investments”。
+- **Documented facts.** The FY2008 letter records an investment of $244 million in two Irish bank stocks and a year-end write-down to $27 million. The account gives only a partial basis for reconstructing the original credit analysis.
+- **Economic inference.** For banks, assess a cheap valuation against asset quality, capacity to absorb losses, and funding structure. This is the skill's inference from the case. The letter does not supply a complete attribution of the loss.
+- **Application test.** Stress-test per-share value after credit losses, collateral haircuts, equity issuance, and deposit outflows. Recalculate capital before interpreting P/B.
+- **Limits to applying the case.** Leave the bank names, purchase dates, total exit proceeds, and full IRR unspecified when relying on this letter alone.
+- **Primary source.** See “Investments,” PDF p. 15. [FY2008 letter](https://www.berkshirehathaway.com/letters/2008ltr.pdf)
 
-## 14. Tesco：耐心与拖延必须区分
+## 14. Tesco and When Patience Becomes Delay
 
-- **前提与机制：** 2014 年信承认，对管理层已有疑虑后卖出过慢；随后市场份额、利润率和会计问题恶化。
-- **结果：** 信中报告已退出，税后损失约 4.44 亿美元。
-- **迁移测试：** 预先写下可观测的退出条件；当多个独立证据同时削弱论点时，重做估值与持有理由，而不是等待回本。
-- **不能照搬：** 长期持有原则不豁免财务真实性和管理层诚信的复核；跌幅大小也不是必须出售的唯一依据。
-- **一手依据：** [2014 年股东信](https://www.berkshirehathaway.com/letters/2014ltr.pdf)，PDF 第 16–17 页，“Investments”中的 Tesco 段落。
+- **Original conditions and mechanism.** In the FY2014 letter, Buffett acknowledged selling too slowly after he had concerns about management. Market share and margins fell, and accounting problems worsened.
+- **Outcome.** The letter reported a full exit and an after-tax loss of about $444 million.
+- **Application test.** Define observable exit conditions in advance. When multiple independent facts weaken the thesis, refresh the valuation and the case for holding before deciding whether to wait.
+- **Limits to applying the case.** Continue checking accounting accuracy and management integrity over a long holding period. Treat the size of a price drop as one input in the decision.
+- **Primary source.** See the Tesco passage in “Investments,” PDF pp. 16–17. [FY2014 letter](https://www.berkshirehathaway.com/letters/2014ltr.pdf)
 
-## 15. Precision Castparts：好企业也可能买贵
+## 15. Precision Castparts and the Price of a Good Business
 
-- **前提与机制：** 2020 年信明确承认，2016 年收购 PCC 时高估正常化盈利，因而支付过高价格；同时仍认可公司竞争位置与经理。
-- **结果与限制：** 航空行业不利变化暴露此前估计错误，减值不应简单全部归因于外部冲击。
-- **迁移测试：** 独立校验正常化销量、利润率、客户集中与产能周期；把“好企业”与“好价格”分别判定。
-- **不能照搬：** 高资本回报率、优秀 CEO、行业第一，都不能自动支持任意收购倍数。
-- **一手依据：** [2020 年股东信](https://www.berkshirehathaway.com/letters/2020ltr.pdf)，PDF 第 3 页，PCC 减值及购买价格讨论。
+- **Original conditions and mechanism.** In the FY2020 letter, Buffett acknowledged overestimating normalized earnings when Berkshire acquired PCC in 2016, which led Berkshire to pay too much. He continued to endorse the company's competitive position and management.
+- **Outcome and limits.** Adverse aerospace conditions exposed flaws in the original estimate. Assess how much of the impairment came from the original price as well as the external shock.
+- **Application test.** Independently verify normalized volumes, margins, customer concentration, and capacity cycles. Evaluate business quality and price separately.
+- **Limits to applying the case.** High ROIC, a capable CEO, and an industry-leading position still require a defensible acquisition multiple.
+- **Primary source.** See the PCC impairment and purchase-price discussion, PDF p. 3. [FY2020 letter](https://www.berkshirehathaway.com/letters/2020ltr.pdf)
 
-## 16. General Re：分散保单可能共享同一灾难因子
+## 16. General Re and Shared Catastrophe Exposure
 
-- **前提与机制：** 2001 年信反思低估聚合风险、准备金不足及争夺业务；“9·11”暴露未得到充分补偿的风险。
-- **结果：** 巴菲特承担监督责任，并强调控制总暴露、纪律定价及必要时拒绝业务。
-- **迁移测试：** 先按共同灾难原因聚合风险，再按证券或合同名称计数；模拟同时损失和融资中断。
-- **不能照搬：** 历史低相关性、规模增长和短期承保利润不能证明尾部风险已受控。
-- **一手依据：** [2001 年股东信](https://www.berkshirehathaway.com/letters/2001pdf.pdf)，PDF 第 7–10 页，“Insurance”“Insurance Operations in 2001”。
+- **Original conditions and mechanism.** The FY2001 letter reflects on underestimated aggregate risk, inadequate reserves, and competition for business. The September 11 attacks exposed risks for which the insurer had been inadequately compensated.
+- **Outcome.** Buffett took responsibility for oversight and stressed controlling aggregate exposure, pricing with discipline, and declining business when necessary.
+- **Application test.** Group exposures by common catastrophe drivers before counting individual securities or contracts. Simulate concurrent losses and disruption to funding.
+- **Limits to applying the case.** Assess tail risk directly even if historical correlations are low, the business is growing, and recent underwriting results are profitable.
+- **Primary source.** See “Insurance” and “Insurance Operations in 2001,” PDF pp. 7–10. [FY2001 letter](https://www.berkshirehathaway.com/letters/2001pdf.pdf)
 
-## 17. BHE：监管承诺也是需要复核的假设
+## 17. BHE and the Durability of Regulatory Assumptions
 
-- **前提与机制：** 2023 年信讨论部分地区公用事业监管回报环境变化及野火责任；巴菲特承认未充分考虑这种变化。
-- **结果与限制：** 当时最终损失仍不确定。不能把信中估计写成已经结案的损失，也不能把公用事业统一视为无风险。
-- **迁移测试：** 审查许可回报、实际回收、投资义务、极端责任和地方规则；压力情景必须允许制度条件改变。
-- **不能照搬：** 需求刚性和长期资产寿命不代表股东对现金流拥有不可撤销的权利。
-- **一手依据：** [2023 年股东信](https://www.berkshirehathaway.com/letters/2023ltr.pdf)，PDF 第 12–13 页，BHE 与监管环境讨论。
+- **Original conditions and mechanism.** The FY2023 letter discusses changes in the regulatory environment for utility returns in some jurisdictions and exposure to wildfire liability. Buffett acknowledged giving too little weight to the possibility of such changes.
+- **Outcome and limits.** The final loss was uncertain at the time. Label the letter's figures as estimates and evaluate each utility's risk on its own facts.
+- **Application test.** Examine allowed returns, actual cost recovery, investment obligations, extreme liability scenarios, and local rules. Include a change in the regulatory regime in the stress cases.
+- **Limits to applying the case.** Even with essential demand and long-lived assets, shareholders' access to future cash flows remains subject to regulation and liability.
+- **Primary source.** See the discussion of BHE and its regulatory environment, PDF pp. 12–13. [FY2023 letter](https://www.berkshirehathaway.com/letters/2023ltr.pdf)
 
-## 18. Salomon：坏消息延迟上报会改变损失规模
+## 18. Salomon and the Cost of Delaying Bad News
 
-- **可核实回顾：** 2010 年致经理备忘录指出，未及时面对坏消息把 Salomon 的问题扩大到险些危及公司存续。
-- **经济机制：** 监管、交易对手及客户信任共同决定金融机构能否继续经营；技术性违规可能迅速变成融资问题。
-- **迁移测试：** 追踪问题被发现、上报、披露、修复的时间线；检查董事会是否真正收到坏消息、能否约束高盈利业务。
-- **不能照搬：** 声誉不是可随意打折的“软因素”；但不可凭传言认定欺诈，必须分清指控、调查、裁定与公司回应。
-- **一手依据：** [2010 年股东信及附件](https://www.berkshirehathaway.com/letters/2010ltr.pdf)，PDF 第 26–27 页，2010-07-26 致经理备忘录。
+- **Documented retrospective.** A 2010 memo to managers explains that failing to confront bad news promptly nearly turned Salomon's problem into an existential threat.
+- **Economic mechanism.** The trust of regulators, counterparties, and clients underpins a financial institution's ability to operate. A technical violation can quickly become a funding problem.
+- **Application test.** Trace when the problem was found, escalated, disclosed, and corrected. Check whether the board hears adverse information and can constrain highly profitable businesses.
+- **Limits to applying the case.** Assess the operational and financing effects of reputational damage. Distinguish rumors, allegations, investigations, findings, and the company's response before drawing a conclusion about fraud.
+- **Primary source.** See the 2010-07-26 memo to managers, PDF pp. 26–27. [FY2010 letter and attachments](https://www.berkshirehathaway.com/letters/2010ltr.pdf)
 
-## 19. Sanborn Map：资产折价需要可执行的兑现路径
+## 19. Sanborn Map and a Credible Way to Realize Asset Value
 
-- **可核实回顾：** 1961 年信记述：地图业务衰退，但每股证券资产价值高于股价。巴菲特联合其他大股东推动以证券换回股份；愿意退出的股东在 1960 年重组中实现资产价值。
-- **机制分析：** 持有公司的股份，与能够处分公司资产，是两种不同权利。账面折价必须经过治理、税费和交易程序，才能转为股东可取得的价值。
-- **迁移测试：** 分开估计证券资产与经营业务；写出谁有权推动分配、需要哪些同意、多久能完成、失败后还能回收多少。没有可信兑现路径时，提高折价要求，并允许不投。
-- **不能照搬：** 被动少数股东不能预设自己具有当年大股东联盟的影响力；证券资产还会波动，历史税务安排也不能直接用于今天。
-- **信件转录依据（C 级）：** [Buffett Partnership letters 汇编](https://assets.empirefinancialresearch.com/uploads/2021/02/Buffett-partnership-letters-1957-70-Tilson.pdf)，**1961-01-30** 信，“Sanborn Map”，PDF 第 **10–13 页**。文字归属巴菲特；此链接是第三方整理与托管的转录汇编，含编者材料，非伯克希尔官方原件；这里只采用标明的信件正文。
+- **Documented retrospective.** A 1961 letter records that the map business was declining while the securities portfolio per share was worth more than the stock price. Buffett worked with other large shareholders to arrange a share exchange for securities. Shareholders who wanted to exit realized the asset value in a 1960 reorganization.
+- **Economic mechanism.** Owning shares in a company and having the power to dispose of its assets confer different rights. Governance, taxes, fees, and transaction procedures determine how much of the apparent discount shareholders can realize.
+- **Application test.** Value the securities portfolio and the operating business separately. Identify who can initiate a distribution, which approvals are required, how long it could take, and how much is recoverable if it fails. If the path is uncertain, require a larger discount and consider passing.
+- **Limits to applying the case.** A passive minority holder generally has less influence than a coalition of large shareholders. Securities prices can move, and current tax treatment needs separate verification.
+- **Letter transcript, Tier C.** See “Sanborn Map” in the **1961-01-30** letter, PDF pp. **10–13**. A third party transcribed and hosts the letters with added editorial material. This case draws only on Buffett's letter text. [Buffett partnership letters compilation](https://assets.empirefinancialresearch.com/uploads/2021/02/Buffett-partnership-letters-1957-70-Tilson.pdf)
 
-## 20. Dempster Mill：便宜资产还需要实际经营与退出能力
+## 20. Dempster Mill and the Work of Realizing Cheap Assets
 
-- **可核实回顾：** 1964 年信记述：合伙投资从资产折价买入发展到 1961 年取得控制；Harry Bottle 接任后释放营运资本、改善盈利，1963 年出售经营资产，余下资产主要为现金与证券。
-- **机制分析：** 营运资本占用可以吞噬表面便宜；释放现金需要库存、应收款、成本和经营流程的实际改变，而非修改估值表。
-- **迁移测试：** 按可回收金额审查存货与应收款，计入处置时间、税费、遣散及其他承诺；明确有权且有能力执行的人，再比较继续经营、出售资产与整体退出。
-- **不能照搬：** 控制权与整顿团队不是普通小股东自带条件。一次成功重组不能证明长期低回报企业普遍值得买；释放的资本再投证券后，也会重新承担市场风险。
-- **信件转录依据（C 级）：** [同一合伙企业信件汇编](https://assets.empirefinancialresearch.com/uploads/2021/02/Buffett-partnership-letters-1957-70-Tilson.pdf)，**1964-01-18** 信，“DEMPSTER MILL MFG.”，PDF 第 **63–65 页**（信件日期见第 55 页）。为巴菲特文字的第三方转录，非官方托管原件；未将编者评论归给巴菲特，也未据此计算精确投资年化收益。
+- **Documented retrospective.** A 1964 letter records that the partnership bought shares at a discount to assets and gained control in 1961. Harry Bottle took over, released working capital, and improved profitability. The partnership sold the operating assets in 1963, leaving mostly cash and securities.
+- **Economic mechanism.** Capital tied up in operations can consume an apparent discount. Freeing cash requires changes to inventory, receivables, costs, and operating processes that can actually be implemented.
+- **Application test.** Value inventory and receivables at recoverable amounts. Include disposal time, taxes and fees, severance, and other commitments. Identify who has the authority and ability to execute. Compare continuing operations, asset sales, and a full exit.
+- **Limits to applying the case.** An ordinary minority holder generally lacks both control and a turnaround team. Assess each low-return business individually. Reinvesting released capital in securities brings market risk back into the equation.
+- **Letter transcript, Tier C.** See “DEMPSTER MILL MFG.” in the **1964-01-18** letter, PDF pp. **63–65** (the date is on p. 55). A third party transcribed and hosts Buffett's text. The case attributes only the letter to Buffett and leaves the precise annualized return uncalculated. [Buffett partnership letters compilation](https://assets.empirefinancialresearch.com/uploads/2021/02/Buffett-partnership-letters-1957-70-Tilson.pdf)
 
-## 案例应用输出
+## Applying a Case to a Research Question
 
-在分析目标公司时，输出：选用案例 → 共同经济机制 → 至少一个关键差异 → 需要补证的事实 → 能否迁移。案例可用来提出问题，不能替代目标公司的证据。
+Identify the case, the shared economic mechanism, at least one material difference, the facts that still need verification, and whether the insight applies. Use the case to generate research questions and answer them with evidence from the target company.
 
-避免事后诸葛亮：只有当时可获得的数据才能进入“事前决策质量”评价；后来披露的信息放入“复盘”，并明确区分事实、推断与不可知。
-
+Judge the original decision using only what could have been known at the time. Place later disclosures in the retrospective and distinguish facts, inferences, and what remains unknown.

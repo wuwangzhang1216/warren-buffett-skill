@@ -22,6 +22,8 @@
 
 在 Codex 中以 `$warren-buffett` 开头。在 Claude Code 中将开头换成 `/warren-buffett`。把下面的占位内容换成你想研究的公司。
 
+Skill 的指令、资料和模板使用英文。你可以直接用中文提问，它会默认用你的语言回答。
+
 ```text
 $warren-buffett 研究 [公司名、交易所、证券代码]。
 先读最新财报，标出关键数据的日期与出处。

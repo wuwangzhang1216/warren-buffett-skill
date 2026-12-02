@@ -1,65 +1,63 @@
-# 研究流程与输出深度
+# Research workflows and depth
 
-这些流程是本Skill的执行设计，不是对巴菲特私人工作流程的逐项复刻。
+These workflows are this skill's implementation of the public principles. Buffett's private research process is outside their scope.
 
-## 1. 企业研究
+## 1. Company research
 
-### 快速判断
+### Quick assessment
 
-用用户给定材料及必要的一手来源回答四个问题：能否解释生意；是否有可验证的持续优势；账面利润是否能转为所有者现金；当前价格是否有足够信息可判断。输出结论、关键证据、最大缺口、下一步。不要为一个简单问题生成完整长报告。
+Use the user's materials and any necessary primary sources to answer four questions. Can you explain the business? Is there verifiable evidence of a durable advantage? Do reported earnings become cash for owners? Is there enough information to assess the current price? Give a conclusion, key evidence, the largest gap, and the next step. Keep straightforward requests brief.
 
-### 完整研究
+### Full research
 
-1. **确定范围：** 法定主体、证券类别、日期、币种、持有目的。建立资料清单，不把数据库同名项当同一资产。
-2. **业务地图：** 分部、客户、付费方式、成本、投入、现金归属、竞争者。用一页文字说明现金怎样产生和怎样消失。
-3. **证据台账：** 最新年报、最新中期/季度、关键附注、代理声明或治理报告、必要行业资料。多年历史覆盖一个有意义的周期，缺口明示。
-4. **财务重建：** 收入量价、毛利、经营利润、税、现金转化、营运资本、资本开支、SBC、债务/租赁、股数。异常项逐项处理。
-5. **竞争检验：** 每个护城河主张都配指标、反证、寿命判断和可能瓦解路径。
-6. **资本配置：** 新项目回报、并购、回购、偿债、股利、现金与激励。以每股价值和风险承受力评价。
-7. **估值：** 先选口径，再定经济假设，最后计算情景。不能先定目标价后调参数。
-8. **反方：** 站在有能力的反对者立场写最强意见；若反证成立，展示价值或持有逻辑如何变化。
-9. **适配：** 公司判断与用户组合约束分别说明；没有家庭资料时不制造个性化结论。
-10. **决策记录：** 条件、可证伪指标、复核触发、机会成本与当时已知信息。未来复盘保留原稿。
+1. **Define the scope.** Identify the legal entity, security class, date, currency, and investment objective. List the evidence needed and distinguish database entries with similar names.
+2. **Map the business.** Identify segments, customers, pricing models, costs, investments, where the cash goes, and competitors. Explain on one page how the business generates and uses cash.
+3. **Build the evidence ledger.** Include the latest annual report, the latest interim or quarterly report, key footnotes, proxy or governance reports, and relevant industry sources. Cover enough years to capture a meaningful business cycle, and disclose gaps.
+4. **Rebuild the financials.** Review volume and price, gross margin, operating earnings, taxes, cash conversion, working capital, capital expenditure, stock-based compensation, debt and leases, and share count. Address unusual items individually.
+5. **Test the competitive position.** Give each moat claim a metric, counterevidence, an assessment of durability, and a plausible path to erosion.
+6. **Review capital allocation.** Examine returns on new projects, acquisitions, buybacks, debt repayment, dividends, cash, and incentives. Assess their effects on per-share value and the ability to withstand risk.
+7. **Value the business.** Choose the cash flow and valuation basis, define the economic assumptions, and calculate scenarios. Let the assumptions support the resulting valuation.
+8. **Build the opposing case.** Present the strongest argument an informed skeptic would make. Show what happens to estimated value or the case for holding if the counterevidence is valid.
+9. **Assess portfolio fit.** State the company assessment and the user's portfolio constraints separately. Any personalized conclusion needs the relevant household information.
+10. **Record the decision.** Write down conditions, falsifiable indicators, review triggers, opportunity cost, and what was known at the time. Retain the original record for future reviews.
 
-### 可以停止继续收集资料的条件
+### When to stop collecting evidence
 
-已经识别一个足以否决该研究方向的决定性因素；或者所有决定性假设有足够来源、剩余信息不会实质改变判断；或者关键资料无法获得，继续搜索只增加同一观点的重复引用。停止后交付已有结论与具体限制，不无限堆资料。
+Stop when you find a decisive reason to abandon the line of research, all decisive assumptions have adequate sourcing and further evidence is unlikely to change the conclusion materially, or critical data is unavailable and further searching only repeats the same claim. Report the current conclusion and its specific limitations.
 
-## 2. 对比研究
+## 2. Comparative research
 
-先确认比较目的：质量、价格、预期回报、稳定性还是组合互补。建立同口径表：业务、增量ROIC、再投资空间、正常化现金流、杠杆、管理分配、估值范围、下行机制、数据置信度。
+Establish what the comparison is meant to resolve. It may concern quality, price, expected return, stability, or portfolio fit. Use consistent definitions for the business, incremental ROIC, reinvestment runway, normalized cash flow, leverage, management's capital allocation, valuation range, downside mechanisms, and confidence in the data.
 
-不要以单一分数决定胜负。说明权衡：较好企业可能较贵；较便宜企业可能有结构性风险。无法统一口径时保留差异，而不是强行排行。
+Explain the trade-offs. A better business may carry a higher price, and a cheaper business may have structural risks. A single score can obscure those differences. Where the data cannot be made comparable, show the differences and leave the ranking open.
 
-## 3. 组合研究
+## 3. Portfolio research
 
-先核对分母与账户范围，再穿透重复持仓、共同收入来源、币种和杠杆。压力情景来自经济叙事，不是给每只股票独立随机跌幅。分别报告组合可能损失、所需现金和融资压力，不用主观情景伪装统计置信区间。
+Verify the denominator and which accounts are included, then look through holdings for overlap, common revenue sources, currency exposures, and leverage. Ground stress scenarios in an economic story so asset-level shocks describe a coherent event. Report possible portfolio losses, cash needed, and funding pressure separately. Label subjective scenarios as such and reserve statistical confidence intervals for models that support them.
 
-已有投资政策和税务约束优先。用户要求简单检查时不索取完整私人资料；只有个人行动结论确实需要时才补问。
+Respect existing investment policies and tax constraints. For a simple check, request only the necessary information. Ask for personal details if a proposed action genuinely depends on them.
 
-## 4. 持仓跟踪
+## 4. Holdings tracking
 
-获取原始文件与修订 → 核验日期/证券/单位 → 与上期同一口径比较 → 分离股数与价格变化 → 说明未知交易动机 → 回到用户自己的价格与约束。
+Retrieve the original filings and amendments, verify dates, securities, and units, and compare with the previous period on the same basis. Separate changes in share count from changes in price. Acknowledge unknown reasons for the trades, then return to the price and constraints relevant to the user.
 
-当前季度数据不可得时明确停留在已披露季度，不通过新闻标题补造持仓。不得将持仓变化写成巴菲特对整个市场的确定预测。
+If the current quarter is unavailable, report through the latest disclosed quarter. Use original filings for holdings data. A change in holdings alone does not establish Buffett's forecast for the entire market.
 
-## 5. 心态与复盘
+## 5. Temperament and review
 
-先问触发动作的事实：业绩、融资、法律事件、价格还是他人盈利。把身体/情绪压力与商业信息分开。用原始投资日志检查论点，列需要等待的具体证据；若实际财务约束已变化，不能用“坚守”回避。
+Identify what prompted the action. It could be business performance, financing, a legal event, a price move, or someone else's profits. Separate physical and emotional stress from information about the business. Use the original investment journal to test the thesis and specify the evidence worth waiting for. Reassess the position if the investor's financial constraints have changed.
 
-复盘矩阵：
-
-| 过程 | 结果好 | 结果差 |
+| Process | Good outcome | Poor outcome |
 |---|---|---|
-| 合理 | 保留可重复步骤，检查运气 | 更新概率与风险，不因一次结果全盘推翻 |
-| 有缺陷 | 修正流程，避免盈利掩盖错误 | 识别错误层级，限制重复损失 |
+| Sound | Keep the repeatable steps and consider the role of luck | Revise probability and risk estimates in proportion to what the result reveals |
+| Flawed | Correct the process even when the decision made money | Identify where the error arose and limit repeat losses |
 
-## 6. 四项审查如何协作
+## 6. Coordinate the four reviews
 
-商业审查解释经济机制；财务审查复核口径与公式；反方审查找决定性反证；组合审查找共同风险和被迫卖出。可由同一Agent依次完成，也可在支持的环境中并行。
+The business review explains the economics. The financial review checks definitions and formulas. The opposing review looks for decisive counterevidence. The portfolio review identifies shared risks and possible forced sales. One agent can perform the four reviews in order, or agents can run them in parallel if the environment supports delegation.
 
-并行时共享原始材料和证据表，不先把最终判断发给所有人以制造一致。冲突应追溯定义、时间或假设，不能简单投票。主Agent确认所有关键事实可追溯，决定最终输出。
+For parallel work, share the original materials and evidence ledger. Let reviewers form independent conclusions before showing them an overall judgment. Resolve disagreements by tracing them to a definition, date, or assumption. The lead agent verifies that all material facts are traceable and decides what to present.
 
-## 7. 完成定义
+## 7. Completion criteria
 
-用户的问题得到直接回答；决定性事实有来源；未知被明确保留；公式可复算；反方足够有力；行动条件与约束一致。不能将“报告已生成”当成“投资一定正确”。
+Answer the user's question directly. Source decisive facts, state what remains unknown, make the calculations reproducible, present a substantive opposing case, and align any conditions for action with the user's constraints. A complete report can establish that the research process is complete. The investment outcome remains uncertain.

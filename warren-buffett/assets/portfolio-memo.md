@@ -1,36 +1,39 @@
-# 组合审查：{{账户或全部资产范围}}
+# Portfolio Review
 
-日期：{{date}} ｜ 基础币种：{{currency}} ｜ 总市值分母：{{value}}
-已纳入/未纳入资产负债：{{scope}} ｜ 资金期限与用途：{{known_or_missing}}
+**Accounts or total asset scope** — {{accounts or asset scope}}
 
-## 主要发现
+| Date | Base currency | Total market-value denominator | Assets and liabilities included or excluded | Time horizon and purpose of funds |
+|---|---|---:|---|---|
+| {{date}} | {{currency}} | {{value}} | {{scope}} | {{known_or_missing}} |
 
-{{最大的共同风险、流动性问题、已有优点与待补资料}}
+## Main findings
 
-## 持仓与穿透
+{{Largest shared risks, liquidity issues, current strengths, and information still needed}}
 
-| 资产 | 基础币种市值 | 权重 | 行业 | 币种 | 共同因子 | 数据日期 |
+## Holdings and look-through exposure
+
+| Asset | Market value in base currency | Weight | Industry | Currency | Common factors | Data date |
 |---|---:|---:|---|---|---|---|
 | {{asset}} | | | | | | |
 
-{{ETF/集团穿透、重复资产、未知部分、分母变化}}
+{{Look-through exposures for ETFs and conglomerates, duplicate assets, unknown exposures, and changes to the denominator}}
 
-## 现金与融资
+## Cash and funding
 
-{{支出计划、应急资金、债务期限、融资条款、个人收入相关性；没有资料则说明}}
+{{Planned spending, emergency reserves, debt maturities, financing terms, and correlation with personal income. Mark unavailable information.}}
 
-## 同时发生的压力情景
+## Joint stress scenarios
 
-| 情景 | 经营/价格/汇率假设 | 总损益 | 流动性后果 | 是否可能被迫卖出 |
+| Scenario | Operating, price, and currency assumptions | Total gain or loss | Liquidity consequences | Risk of forced selling |
 |---|---|---:|---|---|
 | {{scenario}} | | | | |
 
-情景是用户/研究假设，不是概率预测或VaR。说明模型遗漏的负债、杠杆、尾部风险。
+Treat scenarios as user or research assumptions. Reserve probability forecasts and value at risk (VaR) for models that support them. Identify omitted liabilities, leverage, and tail risks.
 
-## 可以考虑的调整与条件
+## Adjustments to consider and their conditions
 
-{{以约束和风险为依据；列交易成本、税费、机会成本；不自动下单}}
+{{Ground any adjustment in constraints and risks. List trading costs, taxes, and opportunity costs. Keep this review within investment research.}}
 
-## 后续复核
+## Follow-up
 
-{{需要的资料、复核事件、研究优先级、来源}}
+{{Required information, events that trigger review, research priorities, and sources}}

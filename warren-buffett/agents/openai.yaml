@@ -1,4 +1,4 @@
 interface:
-  display_name: "巴菲特投资研究"
-  short_description: "以巴菲特的方法研究企业价值、投资组合、资本配置和决策心态"
-  default_prompt: "使用 $warren-buffett，依据最新一手资料分析这家企业的护城河、股东收益、估值、安全边际与反方证据。"
+  display_name: "Warren Buffett Investment Research"
+  short_description: "Research businesses, valuation, and portfolio risk"
+  default_prompt: "Use $warren-buffett to analyze this company's moat, owner earnings, valuation, margin of safety, and strongest counterargument using current primary sources."

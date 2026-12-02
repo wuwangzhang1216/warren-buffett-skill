@@ -1,67 +1,72 @@
-# 投资研究备忘录：{{企业 / 证券}}
+# Investment Research Memo
 
-研究日：{{date}} ｜ 财报截止：{{period}} ｜ 报价时间与时区：{{timestamp}}
-证券类别/交易所：{{security}} ｜ 币种：{{currency}} ｜ 研究范围：{{scope}}
+**Business or security** — {{company / security}}
 
-## 结论与成立条件
+| Research date | Reporting period end | Quote time and zone | Share class and exchange | Currency | Scope |
+|---|---|---|---|---|---|
+| {{date}} | {{period}} | {{timestamp}} | {{security}} | {{currency}} | {{scope}} |
 
-判断：{{不研究 / 证据不足 / 观察 / 条件成立时有吸引力 / 持有复核 / 退出复核}}
-最重要的依据：{{2–3项}}
-改变结论的事实：{{具体且可验证}}
+## Judgment and conditions
 
-## 企业怎样赚钱
+- **Status** — {{pass / evidence insufficient / watch / attractive under stated conditions / review holding / review exit}}
+- **Main reasons** — {{two or three items}}
+- **Facts that would change the conclusion** — {{specific and verifiable}}
 
-{{客户、产品、付费、成本、投入、现金归属、竞争与关键变量}}
+## How the business makes money
 
-## 证据与未知
+{{Customers, products, payments, costs, investment, who receives the cash, competition, and key variables}}
 
-| 决定性事实 | 期间/单位 | 原始来源与定位 | 已知/假设/推断 | 相反证据与限制 |
+## Evidence and unknowns
+
+| Decisive fact | Period and unit | Primary source and locator | Fact, assumption, or inference | Contradictory evidence and limits |
 |---|---|---|---|---|
 | {{fact}} | {{period}} | {{url + locator}} | {{status}} | {{limits}} |
 
-## 商业质量与管理
+## Business quality and management
 
-{{护城河证据、优势寿命、增量ROIC、再投资空间、激励、回购、并购、诚信}}
+{{Moat evidence, durability of advantages, incremental ROIC, reinvestment runway, incentives, repurchases, acquisitions, and integrity}}
 
-## 从利润到所有者现金
+## From profit to owner cash flow
 
-| 项目 | 下限 | 中性 | 上限 | 来源及调整理由 |
+| Item | Low estimate | Midpoint | High estimate | Source and reason for adjustment |
 |---|---:|---:|---:|---|
-| 正常化利润 | | | | |
-| 合理非现金调整 | | | | |
-| 维护资本开支 | | | | |
-| 维持经营营运资本 | | | | |
-| 增长再投资 | | | | |
-| 其他经济成本与融资变化 | | | | |
+| Normalized profit | | | | |
+| Justified noncash adjustments | | | | |
+| Maintenance capital expenditure | | | | |
+| Working capital needed to sustain operations | | | | |
+| Reinvestment for growth | | | | |
+| Other economic costs and financing changes | | | | |
 
-SBC/租赁/股数处理：{{说明，避免重复}}
+**Treatment of SBC, leases, and share count** — {{Explain where each item is accounted for to guard against double counting.}}
 
-## 估值与价格
+## Valuation and price
 
-口径：{{FCFE / FCFF / 行业模型}} ｜ 折现依据：{{说明}} ｜ 金额与股数单位：{{unit}}
+| Basis | Discount rate rationale | Money and share units |
+|---|---|---|
+| {{FCFE / FCFF / sector model}} | {{explain}} | {{unit}} |
 
-| 情景 | 经营假设 | 现金流与再投资 | 折现/终值 | 每股价值 | 现价安全边际 | 最大脆弱点 |
+| Scenario | Operating assumptions | Cash flow and reinvestment | Discounting and terminal value | Value per share | Margin of safety at the current price | Most fragile assumption |
 |---|---|---|---|---:|---:|---|
-| 下行 | | | | | | |
-| 基准 | | | | | | |
-| 上行 | | | | | | |
+| Downside | | | | | | |
+| Base | | | | | | |
+| Upside | | | | | | |
 
-{{敏感性、终值占比、资本结构桥接、概率是否适用、估值不确定性}}
+{{Sensitivity, terminal value share, bridge to equity, whether probabilities are appropriate, and valuation uncertainty}}
 
-## 最强反方与失败预演
+## Strongest objections and pre-mortem
 
-1. {{论点 / 证据 / 如何影响现金流 / 监测信号}}
-2. {{论点 / 证据 / 如何影响现金流 / 监测信号}}
-3. {{论点 / 证据 / 如何影响现金流 / 监测信号}}
+1. {{Objection, evidence, effect on cash flow, and monitoring signal}}
+2. {{Objection, evidence, effect on cash flow, and monitoring signal}}
+3. {{Objection, evidence, effect on cash flow, and monitoring signal}}
 
-## 组合与机会成本
+## Portfolio fit and opportunity cost
 
-{{期限、流动性、共同风险、已有暴露、税费；未知个人条件不得填造}}
+{{Time horizon, liquidity, common risks, existing exposure, taxes, and costs. Identify missing personal constraints.}}
 
-## 监测与下一步
+## Monitoring and next steps
 
-{{最多3项决定性待核验事实；复核事件；继续持有与失效条件}}
+{{Up to three decisive facts to verify, review triggers, and conditions for holding or invalidating the thesis}}
 
-## 来源
+## Sources
 
-{{原作者、标题、财年/发表日、URL、章节或页码、检索日}}
+{{Original author, title, fiscal year or publication date, URL, section or page, and retrieval date}}

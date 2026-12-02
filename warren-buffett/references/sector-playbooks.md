@@ -1,26 +1,26 @@
-# 行业差异：先选方法，再填数字
+# Sector Playbooks for Business Analysis and Valuation
 
-以下是将企业所有者视角用于不同行业的研究实现，不是巴菲特规定的统一行业筛选器。所有当前行业判断仍需公司资料。
+These research methods apply the business owner's perspective across industries. Use current evidence about the company to make sector judgments. The methods are research tools derived from public materials.
 
-| 类型 | 先问什么 | 核查数据 | 估值方向 | 最易误判 |
+| Business type | Questions to start with | Evidence to check | Valuation approach | Common errors |
 |---|---|---|---|---|
-| 品牌消费 | 消费者是否主动选它，提价是否损失销量 | 价格/销量拆分、复购、渠道库存、营销、份额 | 正常化owner earnings、FCFF/FCFE | 将营销热度、渠道压货当护城河 |
-| 软件/平台 | 客户为什么续约，替代成本是否下降 | 留存、净收入留存、客户集中、单位经济、SBC、算力资本开支 | 支付增长成本后的现金流，竞争衰退情景 | 高毛利等于高护城河；忽略稀释与基础设施投入 |
-| 银行 | 资产损失由谁承担，负债何时离开 | 信用损失、逾期、存款结构、资金成本、资本、期限错配 | 可分配股利、剩余收益、资本调整后的收益 | 用普通工业FCF；把高杠杆ROE当经营优势 |
-| 保险 | 承保是否赚钱、准备金是否足够 | 跨周期综合成本率、准备金发展、再保、巨灾、资产负债久期 | 承保价值与投资价值避免双计 | 浮存金无成本、永不流出；凭单年盈利判断 |
-| 铁路/公用事业 | 再投资能否按合理回报回收 | 维护与增长支出、监管回报、运量、债务、事故/灾害索偿 | 长期现金流/分部价值，明确监管资本支出 | 重资产一定差；受监管一定安全 |
-| 商品/资源 | 自己是否控制售价，周期底部能否活 | 成本曲线、资源寿命、维持产量投入、杠杆、复垦义务 | 跨周期利润、有限寿命现金流 | 高峰期低PE、储量账面值、忽略替代资本开支 |
-| 零售/分销 | 库存与渠道优势是否可持续 | 同店量价、周转、损耗、租赁、供应商信用 | 租赁口径一致的现金流 | 负营运资本自动等于优质；拖欠货款当现金创造 |
-| 控股集团 | 控股权、交叉持股和资金是否可调动 | 分部收益、总部成本、税负、限制现金、子公司债务 | SOTP，消除重复资产/现金流 | 13F等于全部资产；加上市值又加相关利润 |
-| 早期亏损/转型 | 成熟经济性有证据吗，跑道多久 | 现金消耗、融资、单位贡献、稀释、可验证里程碑 | 明确情景、必要时暂不估值 | 用遥远终值遮盖未知商业模式 |
-| 特殊事件/清算 | 价值如何兑现、谁有优先索偿 | 条款、时间、失败损失、监管、费用、资产可变现性 | 概率/时间/损失情景，仅在能理解时 | 把早期workouts说成无风险套利 |
+| Consumer brands | Do consumers actively choose the brand? Does raising prices reduce sales volume? | Price and volume breakdowns, repeat purchases, channel inventory, marketing, and market share | Normalized owner earnings and FCFF or FCFE | Treating marketing buzz or channel stuffing as a moat |
+| Software and platforms | Why do customers renew? Are switching costs falling? | Retention, net revenue retention, customer concentration, unit economics, SBC, and compute capital spending | Cash flow after growth investment, with scenarios for weakening competitive position | Assuming high gross margins establish a strong moat, or overlooking dilution and infrastructure spending |
+| Banks | Who absorbs asset losses? When can funding leave? | Credit losses, delinquencies, deposit mix, funding costs, capital, and maturity mismatches | Distributable dividends, residual income, or capital-adjusted earnings | Using an industrial free cash flow model or mistaking leverage-driven ROE for a business advantage |
+| Insurers | Is underwriting profitable? Are reserves adequate? | Through-cycle combined ratios, reserve development, reinsurance, catastrophe exposure, and asset and liability duration | Value underwriting and investments on a consistent basis to avoid double counting | Assuming float is free and permanent or extrapolating a single profitable year |
+| Railroads and utilities | Can reinvestment earn an adequate return? | Maintenance and growth spending, regulated returns, traffic or volumes, debt, and accident or disaster claims | Long-term cash flow or segment valuation with explicit regulated capital spending | Assuming capital intensity always damages economics or regulation ensures safety |
+| Commodities and resources | Does the business control pricing? Can it survive a trough? | Cost curve, resource life, spending to sustain output, leverage, and reclamation obligations | Through-cycle earnings and finite-life cash flows | Relying on low peak-cycle P/E or book values of reserves, or overlooking replacement capital expenditures |
+| Retailers and distributors | Are inventory and distribution advantages durable? | Same-store volume and pricing, inventory turnover, shrink, leases, and supplier credit | Cash flow with consistent lease treatment | Treating negative working capital as inherently attractive or overdue bills as sustainable cash generation |
+| Holding companies | Who has control, what interests overlap, and can cash move within the group? | Segment earnings, headquarters costs, taxes, restricted cash, and subsidiary debt | Sum of the parts with duplicated assets and cash flows removed | Treating Form 13F holdings as the full asset base or adding market values and also capitalizing the associated earnings |
+| Early-stage losses and turnarounds | Is there evidence of viable economics at maturity? How long is the funding runway? | Cash burn, financing, unit contribution, dilution, and verifiable milestones | Explicit scenarios, with valuation deferred where evidence is insufficient | Using a distant terminal value to obscure uncertain business economics |
+| Special situations and liquidations | How will value be realized, and who has priority? | Deal terms, timing, losses if the deal fails, regulation, expenses, and realizable asset value | Assess probability, timing, and loss scenarios when the situation is understandable | Treating Buffett's early workouts as risk-free arbitrage |
 
-## 行业路由原则
+## Choosing the Appropriate Method
 
-1. 不以“是不是科技股”决定能否理解；研究技术如何改变客户行为、持续投入与竞争寿命。
-2. 不用高利润率替代增量资本回报，不用高ROE替代杠杆调整后的经营质量。
-3. 不将股息率当安全边际；分红若由借债、出售资产或资本不足支持，要纠正。
-4. 财报之外的证据也要可追溯：客户流失、监管变化和竞争价格应有日期与样本范围。
-5. 单一行业缺乏能力时，结论可以是先补证或放入太难清单，而不是制造虚假精度。
+1. Examine how technology affects customer behavior, recurring spending, and the life of competitive advantages in any industry.
+2. Measure incremental return on capital separately from profit margins, and adjust for leverage when interpreting return on equity.
+3. Evaluate dividend sustainability separately from the margin of safety. Flag payouts funded through borrowing, asset sales, or depletion of required capital.
+4. Keep nonfinancial evidence traceable. Give dates and sample scope for customer losses, regulatory changes, and competitors' pricing.
+5. If the business is outside your circle of competence, identify the information needed or place it in the too-hard pile.
 
-历史对照见[案例库](case-library.md)的See’s、BNSF和BHE条目及其原始出处。用案例提出问题，再以目标企业的当期证据验证。
+For historical comparisons and original sources, see the See's, BNSF, and BHE entries in the [case library](case-library.md). Use cases to frame questions, then answer them with current evidence about the business under review.

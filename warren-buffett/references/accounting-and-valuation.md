@@ -1,95 +1,95 @@
-# 会计、股东收益与估值
+# Accounting, Owner Earnings, and Valuation
 
-## 目录
+## Contents
 
-1. 从财报到可分配现金
-2. 经济质量与增长
-3. 选择估值口径
-4. 情景、终值与反向检验
-5. 资本配置与排错
+1. From financial statements to distributable cash
+2. Business economics and growth
+3. Choosing a valuation method
+4. Scenarios, terminal value, and reverse valuation
+5. Capital allocation and error checks
 
-## 1. 从财报到可分配现金
+## 1. From Financial Statements to Distributable Cash
 
-1986年信附录用利润、适当的非现金调整和维持竞争地位/产量所需的资本开支解释owner earnings；维持经营所需的增量营运资本也不能漏。维护支出需要估计，因此结果不应假装精确。[1986年信，Appendix，owner earnings段](https://www.berkshirehathaway.com/letters/1986.html)
+The appendix to Berkshire's 1986 letter defines owner earnings using reported earnings, appropriate noncash adjustments, and the capital spending needed to maintain the company's competitive position and unit volume. Include any additional working capital required to sustain operations. Maintenance spending is an estimate, so present owner earnings with a corresponding degree of precision. [1986 letter, Appendix, owner earnings discussion](https://www.berkshirehathaway.com/letters/1986.html)
 
-研究用调节式，而非标准化财报科目：
+Use this reconciliation as a research estimate outside the standard financial statement line items.
 
-`正常化股东收益 ≈ 正常化归母利润 + 可合理加回的非现金费用 − 维护资本开支 − 维持经营所需的营运资本增加 − 尚未体现的持续经济成本`
+`Normalized owner earnings ≈ normalized net income attributable to the parent + justifiable noncash add-backs − maintenance capital expenditures − incremental working capital needed to sustain operations − recurring economic costs not yet captured`
 
-逐项列来源、理由、保守/中性范围：
+For each adjustment, give the source, rationale, and a range from conservative to neutral assumptions.
 
-| 项目 | 核查动作 | 易错点 |
+| Item | What to check | Common errors |
 |---|---|---|
-| 净利润 | 分开经营与投资重估、处置、诉讼、周期因素 | 剔除反复发生的“重组费” |
-| D&A | 区分经济折旧、收购摊销、真正消耗 | 一律加回，或以折旧代替维护支出 |
-| 资本开支 | 附注、产能、设备年龄、同行交叉核验 | 公司称为“增长”的投入全部忽略 |
-| 营运资本 | 理解应收、存货、应付、预付、合同负债 | CFO已扣后重复扣；把拖延付款当改善 |
-| 股权激励 | 判断起点是否已扣，经济成本或稀释计一次 | 从CFO出发保留SBC加回且冻结股数 |
-| 租赁 | 现金流分类与债务桥接一致 | 扣全部租金又扣租赁债务而未调整价值 |
-| 并购 | 分开内生与收购增长，计持续经济投入 | 排除全部收购开支却永久外推收购增长 |
+| Net income | Separate operating results from investment revaluations, disposals, litigation, and cyclical effects | Excluding recurring charges labeled as restructuring |
+| D&A | Distinguish economic depreciation, acquisition-related amortization, and actual asset consumption | Adding it all back or treating depreciation as maintenance spending |
+| Capital expenditures | Cross-check the notes, capacity, equipment age, and peers | Ignoring spending because management labels it as growth |
+| Working capital | Understand receivables, inventory, payables, prepayments, and contract liabilities | Deducting amounts already reflected in operating cash flow or mistaking delayed payments for an improvement |
+| Stock-based compensation | Identify any expense in the starting figure and capture its economic cost or dilution once | Keeping the SBC add-back in operating cash flow while fixing the share count |
+| Leases | Align the cash flow classification with the bridge to equity value | Deducting full rent and lease debt without adjusting the valuation |
+| Acquisitions | Separate organic from acquired growth and capture the recurring investment needed to sustain it | Excluding all acquisition costs while projecting acquired growth indefinitely |
 
-维护/增长拆分不可得时给区间，用总资本开支交叉检查，不编造统一比例。周期业务覆盖完整周期；金融业务先走行业方法。
+When the split between maintenance and growth capital expenditures is unavailable, estimate a range and cross-check it against total capital expenditures. Cover a full cycle for cyclical businesses. For financial businesses, start with the applicable industry methods.
 
-### 股权激励的一致处理
+### Consistent Treatment of Stock-Based Compensation
 
-**经济成本法：** 保留净利润内的SBC费用；从CFO出发时撤销不适当的SBC加回。使用合理既有稀释股数，未来不重复加入同笔稀释。
+**Economic cost method.** Keep SBC expense in net income. When starting from operating cash flow, reverse any unwarranted SBC add-back. Use a reasonable current diluted share count and avoid counting the same dilution again in future years.
 
-**股数法：** 在现金流中加回SBC，同时逐年模拟新股、归属、行权收入、回购成本与每股所有权。不能只在脚注提醒稀释。
+**Share count method.** Add SBC back to cash flows and model share issuance, vesting, exercise proceeds, repurchase costs, and ownership per share each year. Quantify the effect of dilution in the model.
 
-内置脚本只支持经济成本法和固定股数。复杂期权、可转债、未来稀释另建模型；股权激励不是因为“非现金”就没有成本。
+The bundled scripts support the economic cost method with a constant share count. Use a separate model for complex options, convertible securities, and future dilution. SBC carries an economic cost even when it does not require a cash payment.
 
-## 2. 经济质量与增长
+## 2. Business Economics and Growth
 
-`ROIC = 正常化税后经营利润 / 平均经营投入资本`。说明商誉、成本基础、负营运资本与轻资产调整。历史ROIC不证明未来增量回报。
+`ROIC = normalized after-tax operating profit / average invested operating capital`. Explain the treatment of goodwill, cost basis, negative working capital, and asset-light operations. Use separate evidence for future incremental returns.
 
-`增量ROIC ≈ 多年新增正常化税后经营利润 / 对应新增投入资本`。收益和投入必须对应相同经济项目，避免单年时点错配。
+`Incremental ROIC ≈ increase in normalized after-tax operating profit over several years / corresponding increase in invested capital`. Match the earnings and capital to the same economic projects and avoid timing mismatches from single-year observations.
 
-稳定期用 `g ≈ 再投资率 × 增量ROIC` 作合理性检查。低于资本成本的回报可能让增长毁损价值。巴菲特区分增长与价值的依据，在于增长所需资本和资本回报。[1992年信，Common Stock Investments / growth and value](https://www.berkshirehathaway.com/letters/1992.html)
+In a steady state, use `g ≈ reinvestment rate × incremental ROIC` as a reasonableness check. Growth can destroy value if returns fall below the cost of capital. Buffett relates the value of growth to the capital it requires and the returns it earns. [1992 letter, Common Stock Investments, growth and value](https://www.berkshirehathaway.com/letters/1992.html)
 
-维护性owner earnings是维持既有能力后的现金，不是“无须支付任何增长投入”的FCFE。先从正常化owner earnings减去额外增长再投资，再处理融资变化，才能得到相应的可分配预测现金流。
+Maintenance-level owner earnings measure the cash remaining after sustaining existing capacity. To project distributable cash flow, first deduct additional reinvestment for growth from normalized owner earnings, then account for changes in financing.
 
-## 3. 选择估值口径
+## 3. Choosing a Valuation Method
 
-| 模型 | 现金流与折现率 | 到普通股的调整 |
+| Model | Cash flow and discount rate | Bridge to common equity |
 |---|---|---|
-| FCFE | 计利息、债务流入/偿还的股权现金流；股权要求回报率 | 不再扣已包含的债务融资义务，只加未包含的净非经营资产 |
-| FCFF | 息前税后经营现金流减经营再投资；一致WACC | 加超额现金/非经营资产，减债务、优先股、少数股权、未计索偿 |
-| 股利/剩余收益 | 银行等资本约束业务的可分配收益 | 核查监管资本、资产质量、资本补充；本包脚本不直接支持 |
-| 分部估值 | 分业务建模，总部成本与交叉持股另列 | 同一现金、债务和现金流只出现一次 |
-| 清算/资产价值 | 可变现净额、变现时间、税费与优先索偿 | 账面折价不是兑现保证；需现金消耗和催化剂检查 |
+| FCFE | Cash flow to common equity including interest, borrowing, and repayments, discounted at the required return on equity | Add only excluded net nonoperating assets. Deduct debt obligations once through the cash flows |
+| FCFF | After-tax operating cash flow before financing, less operating reinvestment, discounted at a consistent WACC | Add excess cash and nonoperating assets. Deduct debt, preferred shares, noncontrolling interests, and claims excluded from cash flow |
+| Dividend or residual income | Distributable earnings for capital-constrained businesses such as banks | Check regulatory capital, asset quality, and capital needs. Use a separate model |
+| Sum of the parts | Model each business and show headquarters costs and cross-holdings separately | Count each cash balance, debt obligation, and cash flow once |
+| Liquidation or asset value | Net realizable proceeds, time to realization, taxes, expenses, and priority claims | Check cash burn and catalysts before relying on a discount to book value |
 
-FCFE若依赖持续借新债，必须写明债务路径和融资可得性。没有纳入到期还款的“股权现金流”不能仅因命名FCFE就跳过债务。
+If FCFE relies on ongoing borrowing, state the debt schedule and explain how financing will be available. Account for debt maturities when the projected equity cash flows omit repayments.
 
-同币种名义现金流配同币种名义折现率；实际与名义不混用。折现率是机会成本/风险假设，不存在本包认可的“巴菲特统一10%”。同一风险在现金流、折现率与折价中的处理应解释，防止无说明的重复计量。
+Match nominal cash flow with a nominal discount rate in the same currency. Keep real cash flows and discount rates on a consistent basis. The discount rate reflects assumptions about opportunity cost and risk. Select a rate supported by the case rather than assigning a uniform 10% to Buffett. Explain how each risk affects projected cash flow, the discount rate, or any valuation haircut to avoid double counting.
 
-## 4. 情景、终值与反向检验
+## 4. Scenarios, Terminal Value, and Reverse Valuation
 
-给有经济叙事的下行、基准、上行情景，销量/售价/利润率/投入/融资/竞争互相一致。没有可辩护概率时，不机械加权成一个精确价格。
+Build downside, base, and upside scenarios with a coherent economic rationale. Align sales volume, pricing, margins, reinvestment, funding, and competition within each scenario. Weight scenarios only when their probabilities are defensible.
 
-期末折现：`V0 = Σ CFt/(1+r)^t + TVn/(1+r)^n`。
+End-of-year discounting gives `V0 = Σ CFt/(1+r)^t + TVn/(1+r)^n`.
 
-永续法：`TVn = CF(n+1)/(r−g)`，必须 `r>g`，CF(n+1)已扣支持稳态增长的再投资。末期还在复苏或超额利润阶段时，另给稳态现金流及过渡理由。
+For a perpetuity, `TVn = CF(n+1)/(r−g)`, with `r>g`. Deduct reinvestment required for steady-state growth from CF(n+1). If the forecast ends during a recovery or a period of unusually high profits, specify the steady-state cash flow and explain the transition.
 
-衰退、资源耗尽、暂时性优势适合有限期；不能用未经解释的巨大终值把负现金流公司变便宜。脚本支持零终值或明确期末净回收值。
+A finite forecast horizon suits businesses in decline, depleting resources, and temporary advantages. Explain any terminal value that dominates the valuation of a company with negative cash flows. The script supports zero terminal value or an explicit net recovery value at the end of the forecast.
 
-输出每股范围、终值占比、敏感性和输入来源。`安全边际=1−市价/内在价值`；`上涨空间=内在价值/市价−1`。二者不同，内在价值≤0时前者不适用。
+Report a per-share range, the terminal value share, the sensitivity to assumptions, and the sources for the inputs. `Margin of safety = 1 − market price / intrinsic value`. `Upside = intrinsic value / market price − 1`. Margin of safety is undefined in this framework when intrinsic value is ≤0.
 
-反向估值问“现价要求什么经营表现”，再转成收入、利润、投入、市场份额并核验。脚本反解只是数学检查，增长成本不一致时无经济意义。
+Reverse valuation asks what operating performance the current price implies. Translate those expectations into revenue, margins, investment, and market share, then check the evidence. A mathematical solution has economic meaning only if its growth and reinvestment assumptions are consistent.
 
-## 5. 资本配置与排错
+## 5. Capital Allocation and Error Checks
 
-把内部再投资、并购、偿债、回购、股利与保留现金放进同一机会成本框架，检查税后回报、规模、执行风险、融资可靠性和每股价值。不要为了现金“工作”而强制交易。
+Compare internal reinvestment, acquisitions, debt repayment, repurchases, dividends, and cash retention against the same opportunity costs. Assess after-tax returns, scale, execution risk, financing reliability, and per-share value. Holding cash can be the appropriate decision when alternatives offer weak returns.
 
-回购要看价格与剩余流动性；EPS增长不等于价值创造。以股票收购，应比较付出股权的价值与取得业务的价值。[2022年信，repurchases](https://www.berkshirehathaway.com/letters/2022ltr.pdf)；[Owner’s Manual，原则10](https://www.berkshirehathaway.com/ownman.pdf)
+For repurchases, examine the purchase price and remaining liquidity. Check whether the increase in earnings per share reflects an increase in value. For stock-funded acquisitions, compare the value of the shares issued with the value of the business acquired. [2022 letter, repurchases](https://www.berkshirehathaway.com/letters/2022ltr.pdf), [Owner's Manual, Principle 10](https://www.berkshirehathaway.com/ownman.pdf)
 
-出具估值前检查：
+Before issuing a valuation, check each of the following.
 
-- 金额和股数是否同一数量级？百万美元/百万股才直接得到美元/股。
-- CFO、营运资本、维护开支有没有重复调整？SBC有没有漏算或双算？
-- 加回的是可分配超额现金吗？受限现金、经营必需现金和相应税费是否考虑？
-- 财报现金流是否已包含证券收益，桥接又加同一证券价值？
-- 期末股数、平均股数、稀释股数是否混用？回购是否解释历史每股增长？
-- 周期高点、临时税率、异常低投入是否被外推？
-- 结论是否由微小终值变化决定？若是，降低确定性并改善证据。
+- Are monetary amounts and share counts expressed at the same scale? Dividing millions of dollars by millions of shares gives dollars per share.
+- Did you adjust operating cash flow, working capital, or maintenance spending twice? Did you omit or double count SBC?
+- Does the cash add-back represent distributable excess cash? Did you account for restricted cash, cash needed in operations, and applicable taxes?
+- Does the cash flow already include income from securities added separately in the bridge?
+- Did you mix period-end, average, and diluted share counts? How much historical per-share growth came from repurchases?
+- Did you extrapolate a cyclical peak, temporary tax rate, or unusually low investment?
+- Does a slight change in terminal value drive the result? If so, reduce confidence and seek better evidence.
 
-本章公式组合和门槛属于研究实现，不声称复原巴菲特私人模型。
+The formulas and thresholds in this chapter are research tools derived from public sources. Buffett's private valuation model is outside their scope.

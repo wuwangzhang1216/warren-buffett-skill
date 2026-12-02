@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "company": "Fictional Harbor Foods — 教学虚构公司",
+  "company": "Fictional Harbor Foods",
   "as_of": "2026-12-01",
   "currency": "USD",
   "money_scale": "millions",
@@ -11,8 +11,8 @@
   "diluted_shares": 100,
   "sbc_treatment": "economic_cost_in_cash_flows",
   "cash_flow_notes": {
-    "normalization": "所有数字均为虚构。现金流已正常化、税后且未扣融资利息；包括全部合并经营业务，排除超额现金及其他非经营资产的收益。",
-    "reinvestment": "年度与终值现金流均已扣维持和增长资本开支、必要营运资本及SBC经济成本；增长不被当作免费，固定稀释股数是一项简化假设。"
+    "normalization": "All amounts are fictional. Cash flows are normalized, after tax, and before financing interest. They include all consolidated operations and exclude income from excess cash and other non-operating assets.",
+    "reinvestment": "Forecast and terminal cash flows deduct maintenance and growth capital expenditure, required working capital, and the economic cost of stock-based compensation. Reinvestment funds growth. A constant diluted share count is a simplifying assumption."
   },
   "asset_scope": {
     "excess_cash_excluded": true,
@@ -24,7 +24,7 @@
     "noncontrolling_interests": 10,
     "excess_cash": 75,
     "nonoperating_assets": 0,
-    "notes": "全部为同日虚构数值，单位百万美元；经营现金流包含子公司全额经营收益，因此扣除少数股东权益。75为真正超额现金，已排除其收益，不包括维持经营所需现金。"
+    "notes": "All amounts are fictional, in millions of USD, and measured on the same date. Operating cash flows include the full operating contribution of subsidiaries, so the equity bridge deducts noncontrolling interests. The 75 in excess cash excludes operating cash requirements, and income from that excess cash is already excluded from operating cash flows."
   },
   "base_scenario": "base",
   "current_price": 12,
@@ -43,7 +43,7 @@
       "terminal": {
         "type": "perpetual",
         "growth_rate": 0.01,
-        "notes": "虚构压力情景：成熟业务保持1%名义增长；第6年现金流为70×1.01，已扣支持该增长的再投资。"
+        "notes": "Fictional downside case. The mature business grows at 1% nominally. Year-six cash flow is 70 × 1.01 after funding the reinvestment needed for that growth."
       }
     },
     {
@@ -59,7 +59,7 @@
       "terminal": {
         "type": "perpetual",
         "growth_rate": 0.025,
-        "notes": "虚构基准情景：稳定期2.5%名义增长；第6年现金流为117×1.025，已扣支持增长的再投资。"
+        "notes": "Fictional base case. Steady-state nominal growth is 2.5%. Year-six cash flow is 117 × 1.025 after funding reinvestment."
       }
     },
     {
@@ -75,7 +75,7 @@
       "terminal": {
         "type": "perpetual",
         "growth_rate": 0.03,
-        "notes": "虚构有利情景：现金转化改善；第6年现金流为160×1.03，增长资本需求仍已支付。"
+        "notes": "Fictional upside case. Cash conversion improves. Year-six cash flow is 160 × 1.03 after funding the capital required for growth."
       }
     }
   ]

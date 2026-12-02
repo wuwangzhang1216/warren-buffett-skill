@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "portfolio": "Fictional CAD household asset sleeve — 教学虚构组合",
+  "portfolio": "Fictional CAD household asset sleeve",
   "as_of": "2026-12-01",
   "base_currency": "CAD",
   "value_scale": "units",
   "position_model": "long_only_unlevered",
   "liabilities_included": false,
-  "scope_notes": "只含虚构投资资产。所有value已经换算为加元；没有隐藏现金余项。不含住房、雇主收入、个人负债、税费或未来现金支出；不能据此推断家庭整体风险。",
+  "scope_notes": "Covers fictional investment assets only. Every value is already in CAD and all cash is explicitly listed. Housing, employment income, personal liabilities, taxes, fees, and future spending fall outside this sleeve. Assessing overall household risk would require those inputs.",
   "positions": [
     {
       "label": "CAD Cash",
@@ -75,7 +75,7 @@
         "USD": 0.05,
         "EUR": -0.05
       },
-      "notes": "人为设定的同步压力：本地价格下跌；美元对加元升值5%，欧元对加元贬值5%。不是预测。"
+      "notes": "A hypothetical joint stress scenario. Local prices fall, USD appreciates 5% against CAD, and EUR depreciates 5% against CAD."
     },
     {
       "label": "currency_reversal",
@@ -90,7 +90,7 @@
         "USD": -0.15,
         "EUR": -0.1
       },
-      "notes": "只测汇率，所有本地价格不变；美元和欧元每单位的加元价值分别下降15%和10%。"
+      "notes": "An FX-only stress test with local prices held constant. The CAD value of one USD falls 15%, and the CAD value of one EUR falls 10%."
     },
     {
       "label": "business_impairment",
@@ -105,7 +105,7 @@
         "USD": -0.05,
         "EUR": -0.05
       },
-      "notes": "人为设定一项持股重大减值与其他持股共同下跌；不附任何发生概率。"
+      "notes": "An illustrative scenario in which one equity position suffers a severe impairment and other positions fall at the same time. Scenario probabilities are unspecified."
     }
   ]
 }

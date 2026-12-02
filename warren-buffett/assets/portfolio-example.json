@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "portfolio": "Fictional CAD household asset sleeve — 教学虚构组合",
+  "as_of": "2026-12-01",
+  "base_currency": "CAD",
+  "value_scale": "units",
+  "position_model": "long_only_unlevered",
+  "liabilities_included": false,
+  "scope_notes": "只含虚构投资资产。所有value已经换算为加元；没有隐藏现金余项。不含住房、雇主收入、个人负债、税费或未来现金支出；不能据此推断家庭整体风险。",
+  "positions": [
+    {
+      "label": "CAD Cash",
+      "value": 25000,
+      "currency": "CAD",
+      "asset_class": "cash",
+      "sector": "cash",
+      "risk_factors": [
+        "liquidity"
+      ]
+    },
+    {
+      "label": "Canadian Quality Co",
+      "value": 45000,
+      "currency": "CAD",
+      "asset_class": "equity",
+      "sector": "industrials",
+      "risk_factors": [
+        "domestic-demand"
+      ]
+    },
+    {
+      "label": "US Consumer Co",
+      "value": 60000,
+      "currency": "USD",
+      "asset_class": "equity",
+      "sector": "consumer_staples",
+      "risk_factors": [
+        "consumer-spending",
+        "usd-pricing"
+      ]
+    },
+    {
+      "label": "US Industry Fund",
+      "value": 20000,
+      "currency": "USD",
+      "asset_class": "unlevered_fund",
+      "sector": "industrials",
+      "risk_factors": [
+        "industrial-cycle",
+        "usd-pricing"
+      ]
+    },
+    {
+      "label": "EUR Asset Co",
+      "value": 10000,
+      "currency": "EUR",
+      "asset_class": "equity",
+      "sector": "industrials",
+      "risk_factors": [
+        "industrial-cycle"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "recession",
+      "price_shocks": {
+        "CAD Cash": 0,
+        "Canadian Quality Co": -0.35,
+        "US Consumer Co": -0.25,
+        "US Industry Fund": -0.4,
+        "EUR Asset Co": -0.4
+      },
+      "fx_shocks": {
+        "USD": 0.05,
+        "EUR": -0.05
+      },
+      "notes": "人为设定的同步压力：本地价格下跌；美元对加元升值5%，欧元对加元贬值5%。不是预测。"
+    },
+    {
+      "label": "currency_reversal",
+      "price_shocks": {
+        "CAD Cash": 0,
+        "Canadian Quality Co": 0,
+        "US Consumer Co": 0,
+        "US Industry Fund": 0,
+        "EUR Asset Co": 0
+      },
+      "fx_shocks": {
+        "USD": -0.15,
+        "EUR": -0.1
+      },
+      "notes": "只测汇率，所有本地价格不变；美元和欧元每单位的加元价值分别下降15%和10%。"
+    },
+    {
+      "label": "business_impairment",
+      "price_shocks": {
+        "CAD Cash": 0,
+        "Canadian Quality Co": -0.6,
+        "US Consumer Co": -0.1,
+        "US Industry Fund": -0.1,
+        "EUR Asset Co": -0.1
+      },
+      "fx_shocks": {
+        "USD": -0.05,
+        "EUR": -0.05
+      },
+      "notes": "人为设定一项持股重大减值与其他持股共同下跌；不附任何发生概率。"
+    }
+  ]
+}

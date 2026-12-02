@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "company": "Fictional Harbor Foods — 教学虚构公司",
+  "as_of": "2026-12-01",
+  "currency": "USD",
+  "money_scale": "millions",
+  "share_scale": "millions",
+  "cash_flow_basis": "FCFF",
+  "discount_rate_basis": "WACC",
+  "share_count_model": "constant",
+  "diluted_shares": 100,
+  "sbc_treatment": "economic_cost_in_cash_flows",
+  "cash_flow_notes": {
+    "normalization": "所有数字均为虚构。现金流已正常化、税后且未扣融资利息；包括全部合并经营业务，排除超额现金及其他非经营资产的收益。",
+    "reinvestment": "年度与终值现金流均已扣维持和增长资本开支、必要营运资本及SBC经济成本；增长不被当作免费，固定稀释股数是一项简化假设。"
+  },
+  "asset_scope": {
+    "excess_cash_excluded": true,
+    "nonoperating_assets_excluded": true
+  },
+  "bridge": {
+    "debt": 200,
+    "preferred": 0,
+    "noncontrolling_interests": 10,
+    "excess_cash": 75,
+    "nonoperating_assets": 0,
+    "notes": "全部为同日虚构数值，单位百万美元；经营现金流包含子公司全额经营收益，因此扣除少数股东权益。75为真正超额现金，已排除其收益，不包括维持经营所需现金。"
+  },
+  "base_scenario": "base",
+  "current_price": 12,
+  "margin_of_safety": 0.25,
+  "scenarios": [
+    {
+      "label": "bear",
+      "cash_flows": [
+        65,
+        60,
+        63,
+        66,
+        70
+      ],
+      "discount_rate": 0.12,
+      "terminal": {
+        "type": "perpetual",
+        "growth_rate": 0.01,
+        "notes": "虚构压力情景：成熟业务保持1%名义增长；第6年现金流为70×1.01，已扣支持该增长的再投资。"
+      }
+    },
+    {
+      "label": "base",
+      "cash_flows": [
+        85,
+        93,
+        101,
+        109,
+        117
+      ],
+      "discount_rate": 0.1,
+      "terminal": {
+        "type": "perpetual",
+        "growth_rate": 0.025,
+        "notes": "虚构基准情景：稳定期2.5%名义增长；第6年现金流为117×1.025，已扣支持增长的再投资。"
+      }
+    },
+    {
+      "label": "bull",
+      "cash_flows": [
+        90,
+        105,
+        122,
+        140,
+        160
+      ],
+      "discount_rate": 0.09,
+      "terminal": {
+        "type": "perpetual",
+        "growth_rate": 0.03,
+        "notes": "虚构有利情景：现金转化改善；第6年现金流为160×1.03，增长资本需求仍已支付。"
+      }
+    }
+  ]
+}

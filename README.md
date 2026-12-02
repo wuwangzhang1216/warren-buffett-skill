@@ -1,3 +1,5 @@
+**[简体中文](README.md)** · [English](README.en.md)
+
 ![巴菲特投资研究封面，米白纸面上的深绿标题与摊开的账本](docs/images/banner.jpg)
 
 # 用企业所有者的视角做投资研究
